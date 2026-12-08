@@ -2,22 +2,13 @@
   "channels": {
     "Zona DAZN 2": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-plus/",
-      "fetched": "2026-12-08T01:05Z",
+      "fetched": "2026-12-08T11:51Z",
       "matches": []
     },
     "DAZN Italia": {
       "url": "https://www.livesoccertv.com/channels/dazn-italy/",
-      "fetched": "2026-12-08T01:05Z",
+      "fetched": "2026-12-08T11:52Z",
       "matches": [
-        {
-          "home": "Malawi U17",
-          "away": "Botswana U17",
-          "date": "2026-12-08",
-          "time_page": "02:00",
-          "start_utc": "2026-12-08T07:00Z",
-          "competition": "COSAFA U17 Women's Championship",
-          "url": "/match/botswana-u17-vs-malawi-u17/mx60bl#5846538"
-        },
         {
           "home": "Benevento",
           "away": "Calcio Padova",
@@ -35,15 +26,6 @@
           "start_utc": "2026-12-08T12:15Z",
           "competition": "Lebanese Premier League",
           "url": "/match/al-nejmeh-vs-shabab-al-sahel/oqkqy#5815754"
-        },
-        {
-          "home": "Lr Vicenza",
-          "away": "Mantova",
-          "date": "2026-12-08",
-          "time_page": "08:55",
-          "start_utc": "2026-12-08T13:55Z",
-          "competition": "Serie B",
-          "url": "/match/lr-vicenza-vs-mantova/1b18k7yhi#5847430"
         },
         {
           "home": "Angola U17",
@@ -190,6 +172,24 @@
           "url": "/match/south-shields-vs-scarborough-athletic/1uikqz#5685721"
         },
         {
+          "home": "Southend United",
+          "away": "Boston United",
+          "date": "2026-12-08",
+          "time_page": "14:45",
+          "start_utc": "2026-12-08T19:45Z",
+          "competition": "National League",
+          "url": "/match/southend-united-vs-boston-united/5icgq#5682444"
+        },
+        {
+          "home": "Zimbabwe U17",
+          "away": "Eswatini U17",
+          "date": "2026-12-09",
+          "time_page": "02:00",
+          "start_utc": "2026-12-09T07:00Z",
+          "competition": "U-17 Africa Cup of Nations Qualifiers",
+          "url": "/match/eswatini-u17-vs-zimbabwe-u17/gg86k6#5846528"
+        },
+        {
           "home": "Safa",
           "away": "Al Mabarrah",
           "date": "2026-12-08",
@@ -292,7 +292,7 @@
     },
     "Sky Sport Uno": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-uno/",
-      "fetched": "2026-12-08T01:05Z",
+      "fetched": "2026-12-08T11:52Z",
       "matches": [
         {
           "home": "Potenza Calcio",
@@ -343,7 +343,7 @@
     },
     "Sky Sport Calcio": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-serie-a/",
-      "fetched": "2026-12-08T01:06Z",
+      "fetched": "2026-12-08T11:52Z",
       "matches": [
         {
           "home": "Napoli U19",
@@ -421,7 +421,7 @@
     },
     "Sky Sport Max": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-collection/",
-      "fetched": "2026-12-08T01:06Z",
+      "fetched": "2026-12-08T11:52Z",
       "matches": [
         {
           "home": "Team Altamura",
@@ -436,7 +436,7 @@
     },
     "Sky Sport Arena": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-arena-italy/",
-      "fetched": "2026-12-08T01:06Z",
+      "fetched": "2026-12-08T11:52Z",
       "matches": [
         {
           "home": "Campobasso",
@@ -478,7 +478,7 @@
     },
     "Sky Sport 251": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-1/",
-      "fetched": "2026-12-08T01:06Z",
+      "fetched": "2026-12-08T11:53Z",
       "matches": [
         {
           "home": "Potenza Calcio",
@@ -520,7 +520,7 @@
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2026-12-08T01:07Z",
+      "fetched": "2026-12-08T11:53Z",
       "matches": [
         {
           "home": "Campobasso",
@@ -571,7 +571,7 @@
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2026-12-08T01:07Z",
+      "fetched": "2026-12-08T11:53Z",
       "matches": [
         {
           "home": "Team Altamura",
@@ -613,7 +613,7 @@
     },
     "Zona DAZN": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-italy/",
-      "fetched": "2026-12-08T01:04Z",
+      "fetched": "2026-12-08T11:51Z",
       "matches": [
         {
           "home": "Udinese",
@@ -691,7 +691,7 @@
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2026-12-08T01:07Z",
+      "fetched": "2026-12-08T11:53Z",
       "matches": [
         {
           "home": "Athletic Carpi",
@@ -751,7 +751,7 @@
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2026-12-08T01:07Z",
+      "fetched": "2026-12-08T11:54Z",
       "matches": [
         {
           "home": "Viking",
@@ -802,7 +802,7 @@
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2026-12-08T01:08Z",
+      "fetched": "2026-12-08T11:54Z",
       "matches": [
         {
           "home": "Bayern München",
@@ -844,8 +844,17 @@
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2026-12-08T01:08Z",
+      "fetched": "2026-12-08T11:54Z",
       "matches": [
+        {
+          "home": "Manchester United",
+          "away": "RB Leipzig",
+          "date": "2026-12-08",
+          "time_page": "15:00",
+          "start_utc": "2026-12-08T20:00Z",
+          "competition": "UEFA Champions League",
+          "url": "/match/manchester-united-vs-rb-leipzig/63xz9#5774650"
+        },
         {
           "home": "LASK Linz",
           "away": "Fenerbahçe",
@@ -868,7 +877,7 @@
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2026-12-08T01:08Z",
+      "fetched": "2026-12-08T11:54Z",
       "matches": [
         {
           "home": "AEK Athens",
@@ -901,7 +910,7 @@
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2026-12-08T01:08Z",
+      "fetched": "2026-12-08T11:55Z",
       "matches": [
         {
           "home": "Treviso",
@@ -916,12 +925,12 @@
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2026-12-08T01:09Z",
+      "fetched": "2026-12-08T11:55Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2026-12-08T01:09Z",
+      "fetched": "2026-12-08T11:55Z",
       "matches": [
         {
           "home": "Borussia Dortmund",
@@ -954,7 +963,7 @@
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2026-12-08T01:09Z",
+      "fetched": "2026-12-08T11:55Z",
       "matches": [
         {
           "home": "Borussia Dortmund",
@@ -968,6 +977,6 @@
       ]
     }
   },
-  "updated": "2026-12-08T01:09Z",
+  "updated": "2026-12-08T11:55Z",
   "page_timezone": "America/New_York"
 }
