@@ -2,7 +2,7 @@
   "channels": {
     "Zona DAZN 2": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-plus/",
-      "fetched": "2026-12-20T13:41Z",
+      "fetched": "2026-12-21T00:14Z",
       "matches": [
         {
           "home": "Venezia",
@@ -17,187 +17,187 @@
     },
     "DAZN Italia": {
       "url": "https://www.livesoccertv.com/channels/dazn-italy/",
-      "fetched": "2026-12-20T13:41Z",
+      "fetched": "2026-12-21T00:14Z",
       "matches": [
         {
-          "home": "La Cure Sylvester",
-          "away": "Bolton City",
+          "home": "Broki",
+          "away": "Robin Hood",
           "date": "2026-12-20",
-          "time_page": "06:30",
-          "start_utc": "2026-12-20T11:30Z",
-          "competition": "Mauritian League",
-          "url": "/match/bolton-city-vs-la-cure-sylvester/341eon#5849496"
+          "time_page": "17:00",
+          "start_utc": "2026-12-20T22:00Z",
+          "competition": "Suriname Major League",
+          "url": "/match/robin-hood-vs-broki/l9g2kl#5856880"
         },
         {
-          "home": "Halifax Town",
-          "away": "Solihull Moors",
-          "date": "2026-12-20",
-          "time_page": "07:00",
-          "start_utc": "2026-12-20T12:00Z",
-          "competition": "National League",
-          "url": "/match/halifax-town-vs-solihull-moors/80w0z#5682458"
-        },
-        {
-          "home": "Besëlidhja Lezhë",
-          "away": "Burreli",
-          "date": "2026-12-20",
-          "time_page": "07:30",
-          "start_utc": "2026-12-20T12:30Z",
-          "competition": "Kategoria e Parë",
-          "url": "/match/beselidhja-lezhe-vs-burreli/2otco2#5762730"
-        },
-        {
-          "home": "Iliria Fushë-Krujë",
-          "away": "Besa Kavajë",
-          "date": "2026-12-20",
-          "time_page": "07:30",
-          "start_utc": "2026-12-20T12:30Z",
-          "competition": "Kategoria e Parë",
-          "url": "/match/besa-kavaje-vs-iliria-fushe-kruje/1oeoig#5762731"
-        },
-        {
-          "home": "Standard Liège",
-          "away": "Anderlecht",
-          "date": "2026-12-20",
-          "time_page": "07:30",
-          "start_utc": "2026-12-20T12:30Z",
-          "competition": "Pro League",
-          "url": "/match/anderlecht-vs-standard-liege/436s8#5673585"
-        },
-        {
-          "home": "JS Talangaï",
-          "away": "CARA Brazzaville",
-          "date": "2026-12-20",
-          "time_page": "08:00",
-          "start_utc": "2026-12-20T13:00Z",
-          "competition": "Congo Ligue 1",
-          "url": "/match/js-talangai-vs-cara-brazzaville/11fws1#5836147"
-        },
-        {
-          "home": "Rayo Vallecano",
-          "away": "Málaga",
-          "date": "2026-12-20",
-          "time_page": "08:00",
-          "start_utc": "2026-12-20T13:00Z",
-          "competition": "La Liga",
-          "url": "/match/malaga-vs-rayo-vallecano/2d8c0#5667451"
-        },
-        {
-          "home": "Catanzaro",
-          "away": "Arezzo",
-          "date": "2026-12-20",
-          "time_page": "09:00",
-          "start_utc": "2026-12-20T14:00Z",
-          "competition": "Serie B",
-          "url": "/match/catanzaro-vs-arezzo/gjagk#5742639"
-        },
-        {
-          "home": "Torino",
-          "away": "Cagliari",
-          "date": "2026-12-20",
-          "time_page": "09:00",
-          "start_utc": "2026-12-20T14:00Z",
-          "competition": "Serie A",
-          "url": "/match/cagliari-vs-torino/361gv#5654037"
-        },
-        {
-          "home": "Venezia",
-          "away": "Monza",
-          "date": "2026-12-20",
-          "time_page": "09:00",
-          "start_utc": "2026-12-20T14:00Z",
-          "competition": "Serie A",
-          "url": "/match/monza-vs-venezia/g6kv9#5654038"
-        },
-        {
-          "home": "Wealdstone",
-          "away": "Barrow",
-          "date": "2026-12-20",
-          "time_page": "09:00",
-          "start_utc": "2026-12-20T14:00Z",
-          "competition": "National League",
-          "url": "/match/barrow-vs-wealdstone/5db5v#5682459"
-        },
-        {
-          "home": "Hamburger SV",
-          "away": "Bayern",
-          "date": "2026-12-20",
-          "time_page": "10:00",
-          "start_utc": "2026-12-20T15:00Z",
+          "home": "Wolfsburg",
+          "away": "Union Berlin",
+          "date": "2026-12-21",
+          "time_page": "12:00",
+          "start_utc": "2026-12-21T17:00Z",
           "competition": "Frauen-Bundesliga",
-          "url": "/match/bayern-vs-hamburger-sv/8qs6wj#5759140"
+          "url": "/match/wolfsburg-vs-union-berlin/ccfyaw#5759144"
         },
         {
-          "home": "Inter Club",
-          "away": "Racing Club Brazzavile",
-          "date": "2026-12-20",
-          "time_page": "10:00",
-          "start_utc": "2026-12-20T15:00Z",
-          "competition": "Congo Ligue 1",
-          "url": "/match/inter-club-vs-racing-club-brazzavile/2xn4r7#5836148"
+          "home": "Rio Ave",
+          "away": "Benfica",
+          "date": "2026-12-21",
+          "time_page": "13:45",
+          "start_utc": "2026-12-21T18:45Z",
+          "competition": "Primeira Liga",
+          "url": "/match/benfica-vs-rio-ave/1ckpg#5673279"
         },
         {
-          "home": "Celta de Vigo",
-          "away": "Atlético Madrid",
-          "date": "2026-12-20",
-          "time_page": "10:15",
-          "start_utc": "2026-12-20T15:15Z",
+          "home": "Celta de Vigo II",
+          "away": "Eldense",
+          "date": "2026-12-21",
+          "time_page": "14:30",
+          "start_utc": "2026-12-21T19:30Z",
+          "competition": "Segunda Division",
+          "url": "/match/celta-de-vigo-ii-vs-eldense/njkd3#5683730"
+        },
+        {
+          "home": "Athletic Club",
+          "away": "Real Betis",
+          "date": "2026-12-21",
+          "time_page": "15:00",
+          "start_utc": "2026-12-21T20:00Z",
           "competition": "La Liga",
-          "url": "/match/atletico-madrid-vs-celta-de-vigo/2c7gc#5667447"
+          "url": "/match/athletic-club-vs-real-betis/2cqyd#5667445"
         },
         {
-          "home": "AS Kayes",
-          "away": "Cs Bamako",
-          "date": "2026-12-20",
+          "home": "Famalicão",
+          "away": "Porto",
+          "date": "2026-12-21",
+          "time_page": "15:45",
+          "start_utc": "2026-12-21T20:45Z",
+          "competition": "Primeira Liga",
+          "url": "/match/porto-vs-famalicao/8qqks#5673277"
+        },
+        {
+          "home": "Sporting CP",
+          "away": "Estoril",
+          "date": "2026-12-22",
+          "time_page": "15:45",
+          "start_utc": "2026-12-22T20:45Z",
+          "competition": "Primeira Liga",
+          "url": "/match/sporting-cp-vs-estoril/3g1lz#5673281"
+        },
+        {
+          "home": "Korabi Peshkopi",
+          "away": "Kukësi",
+          "date": "2026-12-23",
+          "time_page": "07:30",
+          "start_utc": "2026-12-23T12:30Z",
+          "competition": "Kategoria e Parë",
+          "url": "/match/kukesi-vs-korabi-peshkopi/252huf#5856812"
+        },
+        {
+          "home": "Laçi",
+          "away": "Skënderbeu Korçë",
+          "date": "2026-12-23",
+          "time_page": "07:30",
+          "start_utc": "2026-12-23T12:30Z",
+          "competition": "Kategoria Superiore",
+          "url": "/match/laci-vs-skenderbeu-korce/egs0d#5688696"
+        },
+        {
+          "home": "Reyady Abaseya",
+          "away": "Al Ansar",
+          "date": "2026-12-23",
+          "time_page": "08:00",
+          "start_utc": "2026-12-23T13:00Z",
+          "competition": "Lebanese Premier League",
+          "url": "/match/al-ansar-vs-reyady-abaseya/85vz4n#5856781"
+        },
+        {
+          "home": "USFAS Bamako",
+          "away": "Réal Bamako",
+          "date": "2026-12-23",
           "time_page": "11:00",
-          "start_utc": "2026-12-20T16:00Z",
+          "start_utc": "2026-12-23T16:00Z",
           "competition": "Première Division",
-          "url": "/match/as-kayes-vs-cs-bamako/1ly5w9cho#5858891"
+          "url": "/match/real-bamako-vs-usfas-bamako/1fcdju#5856796"
         },
         {
-          "home": "Carlisle United",
-          "away": "Aldershot Town",
-          "date": "2026-12-20",
-          "time_page": "11:00",
-          "start_utc": "2026-12-20T16:00Z",
+          "home": "Vllaznia Shkodër",
+          "away": "Vora",
+          "date": "2026-12-23",
+          "time_page": "12:30",
+          "start_utc": "2026-12-23T17:30Z",
+          "competition": "Kategoria Superiore",
+          "url": "/match/vllaznia-shkoder-vs-vora/25wyql#5688699"
+        },
+        {
+          "home": "Dinamo City",
+          "away": "Tirana",
+          "date": "2026-12-24",
+          "time_page": "12:30",
+          "start_utc": "2026-12-24T17:30Z",
+          "competition": "Kategoria Superiore",
+          "url": "/match/tirana-vs-dinamo-city/eh85k#5688695"
+        },
+        {
+          "home": "Teuta Durrës",
+          "away": "Egnatia Rrogozhinë",
+          "date": "2026-12-24",
+          "time_page": "12:30",
+          "start_utc": "2026-12-24T17:30Z",
+          "competition": "Kategoria Superiore",
+          "url": "/match/teuta-durres-vs-egnatia-rrogozhine/25tuf7#5688698"
+        },
+        {
+          "home": "Aldershot Town",
+          "away": "Woking",
+          "date": "2026-12-26",
+          "time_page": "07:30",
+          "start_utc": "2026-12-26T12:30Z",
           "competition": "National League",
-          "url": "/match/carlisle-united-vs-aldershot-town/54hkl#5682460"
+          "url": "/match/aldershot-town-vs-woking/7nsth#5682461"
         },
         {
-          "home": "Palermo",
-          "away": "Virtus Entella",
-          "date": "2026-12-20",
-          "time_page": "11:15",
-          "start_utc": "2026-12-20T16:15Z",
-          "competition": "Serie B",
-          "url": "/match/palermo-vs-virtus-entella/6m9p3#5742644"
+          "home": "Club Brugge",
+          "away": "Sporting Charleroi",
+          "date": "2026-12-26",
+          "time_page": "07:30",
+          "start_utc": "2026-12-26T12:30Z",
+          "competition": "Pro League",
+          "url": "/match/sporting-charleroi-vs-club-brugge/42jxe#5673589"
         },
         {
-          "home": "Brikama U.",
-          "away": "Falcons FC",
-          "date": "2026-12-20",
-          "time_page": "11:30",
-          "start_utc": "2026-12-20T16:30Z",
-          "competition": "GFF League",
-          "url": "/match/brikama-u-vs-falcons-fc/uqbb2i#5856849"
+          "home": "Eastleigh",
+          "away": "Worthing",
+          "date": "2026-12-26",
+          "time_page": "07:30",
+          "start_utc": "2026-12-26T12:30Z",
+          "competition": "National League",
+          "url": "/match/eastleigh-vs-worthing/8v4tn#5682464"
         },
         {
-          "home": "BST Galaxy",
-          "away": "Bombada",
-          "date": "2026-12-20",
-          "time_page": "11:30",
-          "start_utc": "2026-12-20T16:30Z",
-          "competition": "GFF League",
-          "url": "/match/bombada-vs-bst-galaxy/ugfe6p#5856844"
+          "home": "Ebbsfleet United",
+          "away": "Dagenham & Redbridge",
+          "date": "2026-12-26",
+          "time_page": "08:00",
+          "start_utc": "2026-12-26T13:00Z",
+          "competition": "National League N / S",
+          "url": "/match/ebbsfleet-united-vs-dagenham-redbridge/44mm1#5686279"
         },
         {
-          "home": "Hawks",
-          "away": "Hart Academy",
-          "date": "2026-12-20",
-          "time_page": "11:30",
-          "start_utc": "2026-12-20T16:30Z",
-          "competition": "GFF League",
-          "url": "/match/hawks-vs-hart-academy/iszjwq#5856850"
+          "home": "Barrow",
+          "away": "Fylde",
+          "date": "2026-12-26",
+          "time_page": "10:00",
+          "start_utc": "2026-12-26T15:00Z",
+          "competition": "National League",
+          "url": "/match/barrow-vs-fylde/5euzn#5682462"
+        },
+        {
+          "home": "Boreham Wood",
+          "away": "Wealdstone",
+          "date": "2026-12-26",
+          "time_page": "10:00",
+          "start_utc": "2026-12-26T15:00Z",
+          "competition": "National League",
+          "url": "/match/boreham-wood-vs-wealdstone/8gwp9#5682463"
         },
         {
           "home": "Atalanta",
@@ -257,8 +257,53 @@
     },
     "Sky Sport Uno": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-uno/",
-      "fetched": "2026-12-20T13:41Z",
+      "fetched": "2026-12-21T00:15Z",
       "matches": [
+        {
+          "home": "Brentford",
+          "away": "Newcastle United",
+          "date": "2026-12-19",
+          "time_page": "07:30",
+          "start_utc": "2026-12-19T12:30Z",
+          "competition": "Premier League",
+          "url": "/match/newcastle-united-vs-brentford/2evan#5661182"
+        },
+        {
+          "home": "Manchester City",
+          "away": "Hull City",
+          "date": "2026-12-19",
+          "time_page": "10:00",
+          "start_utc": "2026-12-19T15:00Z",
+          "competition": "Premier League",
+          "url": "/match/hull-city-vs-manchester-city/17uwp#5661187"
+        },
+        {
+          "home": "Liverpool",
+          "away": "Tottenham Hotspur",
+          "date": "2026-12-19",
+          "time_page": "12:30",
+          "start_utc": "2026-12-19T17:30Z",
+          "competition": "Premier League",
+          "url": "/match/liverpool-vs-tottenham-hotspur/184af#5661186"
+        },
+        {
+          "home": "Roma",
+          "away": "Juventus",
+          "date": "2026-12-19",
+          "time_page": "14:45",
+          "start_utc": "2026-12-19T19:45Z",
+          "competition": "Serie A",
+          "url": "/match/roma-vs-juventus/1wtau#5654030"
+        },
+        {
+          "home": "Inter II",
+          "away": "Casarano",
+          "date": "2026-12-20",
+          "time_page": "06:30",
+          "start_utc": "2026-12-20T11:30Z",
+          "competition": "Serie C",
+          "url": "/match/casarano-vs-inter-ii/97gj8v#5721221"
+        },
         {
           "home": "Catania",
           "away": "Foggia",
@@ -281,8 +326,35 @@
     },
     "Sky Sport Calcio": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-serie-a/",
-      "fetched": "2026-12-20T13:42Z",
+      "fetched": "2026-12-21T00:15Z",
       "matches": [
+        {
+          "home": "Sorrento",
+          "away": "Potenza Calcio",
+          "date": "2026-12-19",
+          "time_page": "08:30",
+          "start_utc": "2026-12-19T13:30Z",
+          "competition": "Serie C",
+          "url": "/match/sorrento-vs-potenza-calcio/1la0ws#5721224"
+        },
+        {
+          "home": "Roma",
+          "away": "Juventus",
+          "date": "2026-12-19",
+          "time_page": "14:45",
+          "start_utc": "2026-12-19T19:45Z",
+          "competition": "Serie A",
+          "url": "/match/roma-vs-juventus/1wtau#5654030"
+        },
+        {
+          "home": "Desenzano Calvina",
+          "away": "Cittadella",
+          "date": "2026-12-20",
+          "time_page": "06:30",
+          "start_utc": "2026-12-20T11:30Z",
+          "competition": "Serie C",
+          "url": "/match/cittadella-vs-desenzano-calvina/1vlanq#5720457"
+        },
         {
           "home": "Brighton & Hove Albion",
           "away": "Ipswich Town",
@@ -305,7 +377,7 @@
     },
     "Sky Sport Max": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-collection/",
-      "fetched": "2026-12-20T13:42Z",
+      "fetched": "2026-12-21T00:15Z",
       "matches": [
         {
           "home": "AFC Bournemouth",
@@ -320,8 +392,26 @@
     },
     "Sky Sport Arena": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-arena-italy/",
-      "fetched": "2026-12-20T13:42Z",
+      "fetched": "2026-12-21T00:16Z",
       "matches": [
+        {
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "date": "2026-12-19",
+          "time_page": "12:30",
+          "start_utc": "2026-12-19T17:30Z",
+          "competition": "Bundesliga",
+          "url": "/match/borussia-dortmund-vs-rb-leipzig/657h9#5672964"
+        },
+        {
+          "home": "Dolomiti Bellunesi",
+          "away": "Pergolettese",
+          "date": "2026-12-20",
+          "time_page": "06:30",
+          "start_utc": "2026-12-20T11:30Z",
+          "competition": "Serie C",
+          "url": "/match/pergolettese-vs-dolomiti-bellunesi/465qys#5720458"
+        },
         {
           "home": "Nottingham Forest",
           "away": "Everton",
@@ -344,8 +434,35 @@
     },
     "Sky Sport 251": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-1/",
-      "fetched": "2026-12-20T13:43Z",
+      "fetched": "2026-12-21T00:16Z",
       "matches": [
+        {
+          "home": "Sorrento",
+          "away": "Potenza Calcio",
+          "date": "2026-12-19",
+          "time_page": "08:30",
+          "start_utc": "2026-12-19T13:30Z",
+          "competition": "Serie C",
+          "url": "/match/sorrento-vs-potenza-calcio/1la0ws#5721224"
+        },
+        {
+          "home": "Audace Cerignola",
+          "away": "Bari 1908",
+          "date": "2026-12-19",
+          "time_page": "11:30",
+          "start_utc": "2026-12-19T16:30Z",
+          "competition": "Serie C",
+          "url": "/match/bari-1908-vs-audace-cerignola/1fi4h0#5721216"
+        },
+        {
+          "home": "Roma",
+          "away": "Juventus",
+          "date": "2026-12-19",
+          "time_page": "14:45",
+          "start_utc": "2026-12-19T19:45Z",
+          "competition": "Serie A",
+          "url": "/match/roma-vs-juventus/1wtau#5654030"
+        },
         {
           "home": "Catania",
           "away": "Foggia",
@@ -368,8 +485,26 @@
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2026-12-20T13:43Z",
+      "fetched": "2026-12-21T00:16Z",
       "matches": [
+        {
+          "home": "Pianese",
+          "away": "Spezia",
+          "date": "2026-12-19",
+          "time_page": "08:30",
+          "start_utc": "2026-12-19T13:30Z",
+          "competition": "Serie C",
+          "url": "/match/spezia-vs-pianese/gfxvk#5720841"
+        },
+        {
+          "home": "Pescara",
+          "away": "Latina",
+          "date": "2026-12-19",
+          "time_page": "11:30",
+          "start_utc": "2026-12-19T16:30Z",
+          "competition": "Serie C",
+          "url": "/match/pescara-vs-latina/9fc6s#5720840"
+        },
         {
           "home": "Union Brescia",
           "away": "Lumezzane",
@@ -392,8 +527,26 @@
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2026-12-20T13:43Z",
+      "fetched": "2026-12-21T00:16Z",
       "matches": [
+        {
+          "home": "Trento",
+          "away": "Novara",
+          "date": "2026-12-19",
+          "time_page": "08:30",
+          "start_utc": "2026-12-19T13:30Z",
+          "competition": "Serie C",
+          "url": "/match/novara-vs-trento/1h8xl8#5720463"
+        },
+        {
+          "home": "Campobasso",
+          "away": "Reggiana",
+          "date": "2026-12-19",
+          "time_page": "11:30",
+          "start_utc": "2026-12-19T16:30Z",
+          "competition": "Serie C",
+          "url": "/match/reggiana-vs-campobasso/e1sp4#5720835"
+        },
         {
           "home": "Perugia",
           "away": "Atalanta II",
@@ -416,8 +569,44 @@
     },
     "Zona DAZN": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-italy/",
-      "fetched": "2026-12-20T13:41Z",
+      "fetched": "2026-12-21T00:14Z",
       "matches": [
+        {
+          "home": "Sassuolo",
+          "away": "Parma",
+          "date": "2026-12-19",
+          "time_page": "09:00",
+          "start_utc": "2026-12-19T14:00Z",
+          "competition": "Serie A",
+          "url": "/match/parma-vs-sassuolo/36y92#5654036"
+        },
+        {
+          "home": "Milan",
+          "away": "Como",
+          "date": "2026-12-19",
+          "time_page": "12:00",
+          "start_utc": "2026-12-19T17:00Z",
+          "competition": "Serie A",
+          "url": "/match/milan-vs-como/6hccj#5654029"
+        },
+        {
+          "home": "Barcelona",
+          "away": "Real Sociedad",
+          "date": "2026-12-19",
+          "time_page": "15:00",
+          "start_utc": "2026-12-19T20:00Z",
+          "competition": "La Liga",
+          "url": "/match/barcelona-vs-real-sociedad/2czn1#5667446"
+        },
+        {
+          "home": "Fiorentina",
+          "away": "Bologna",
+          "date": "2026-12-20",
+          "time_page": "06:30",
+          "start_utc": "2026-12-20T11:30Z",
+          "competition": "Serie A",
+          "url": "/match/bologna-vs-fiorentina/1wrce#5654032"
+        },
         {
           "home": "Torino",
           "away": "Cagliari",
@@ -440,8 +629,26 @@
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2026-12-20T13:43Z",
+      "fetched": "2026-12-21T00:17Z",
       "matches": [
+        {
+          "home": "Alcione",
+          "away": "Juventus II",
+          "date": "2026-12-19",
+          "time_page": "08:30",
+          "start_utc": "2026-12-19T13:30Z",
+          "competition": "Serie C",
+          "url": "/match/juventus-ii-vs-alcione/7fhpm0#5720455"
+        },
+        {
+          "home": "Livorno",
+          "away": "Gubbio",
+          "date": "2026-12-19",
+          "time_page": "11:30",
+          "start_utc": "2026-12-19T16:30Z",
+          "competition": "Serie C",
+          "url": "/match/livorno-vs-gubbio/4dgo7#5720838"
+        },
         {
           "home": "Pro Vercelli",
           "away": "AlbinoLeffe",
@@ -464,8 +671,26 @@
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2026-12-20T13:43Z",
+      "fetched": "2026-12-21T00:17Z",
       "matches": [
+        {
+          "home": "Cosenza",
+          "away": "Barletta",
+          "date": "2026-12-19",
+          "time_page": "08:30",
+          "start_utc": "2026-12-19T13:30Z",
+          "competition": "Serie C",
+          "url": "/match/barletta-vs-cosenza/gqnuq#5721219"
+        },
+        {
+          "home": "Casertana",
+          "away": "Crotone",
+          "date": "2026-12-19",
+          "time_page": "11:30",
+          "start_utc": "2026-12-19T16:30Z",
+          "competition": "Serie C",
+          "url": "/match/crotone-vs-casertana/avrgs#5721217"
+        },
         {
           "home": "Giana Erminio",
           "away": "Union ArzignanoChiampo",
@@ -488,8 +713,26 @@
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2026-12-20T13:44Z",
+      "fetched": "2026-12-21T00:17Z",
       "matches": [
+        {
+          "home": "Sassari Torres",
+          "away": "Vis Pesaro",
+          "date": "2026-12-19",
+          "time_page": "08:30",
+          "start_utc": "2026-12-19T13:30Z",
+          "competition": "Serie C",
+          "url": "/match/vis-pesaro-vs-sassari-torres/1dqccs#5720843"
+        },
+        {
+          "home": "Vado",
+          "away": "Pineto",
+          "date": "2026-12-19",
+          "time_page": "11:30",
+          "start_utc": "2026-12-19T16:30Z",
+          "competition": "Serie C",
+          "url": "/match/vado-vs-pineto/2kmdud#5720844"
+        },
         {
           "home": "Folgore Caratese",
           "away": "Ospitaletto",
@@ -512,8 +755,26 @@
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2026-12-20T13:44Z",
+      "fetched": "2026-12-21T00:17Z",
       "matches": [
+        {
+          "home": "Leeds United",
+          "away": "Fulham",
+          "date": "2026-12-19",
+          "time_page": "10:00",
+          "start_utc": "2026-12-19T15:00Z",
+          "competition": "Premier League",
+          "url": "/match/fulham-vs-leeds-united/26y0d#5661185"
+        },
+        {
+          "home": "Inter II",
+          "away": "Casarano",
+          "date": "2026-12-20",
+          "time_page": "06:30",
+          "start_utc": "2026-12-20T11:30Z",
+          "competition": "Serie C",
+          "url": "/match/casarano-vs-inter-ii/97gj8v#5721221"
+        },
         {
           "home": "Sunderland",
           "away": "Crystal Palace",
@@ -536,7 +797,7 @@
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2026-12-20T13:44Z",
+      "fetched": "2026-12-21T00:18Z",
       "matches": [
         {
           "home": "Desenzano Calvina",
@@ -551,7 +812,7 @@
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2026-12-20T13:45Z",
+      "fetched": "2026-12-21T00:18Z",
       "matches": [
         {
           "home": "Dolomiti Bellunesi",
@@ -566,20 +827,20 @@
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2026-12-20T13:45Z",
+      "fetched": "2026-12-21T00:18Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2026-12-20T13:45Z",
+      "fetched": "2026-12-21T00:18Z",
       "matches": []
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2026-12-20T13:45Z",
+      "fetched": "2026-12-21T00:19Z",
       "matches": []
     }
   },
-  "updated": "2026-12-20T13:45Z",
+  "updated": "2026-12-21T00:19Z",
   "page_timezone": "America/New_York"
 }
