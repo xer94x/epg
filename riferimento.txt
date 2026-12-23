@@ -11,6 +11,8 @@ Rai1 HD
 Rai1.it
 Rai 4K.it
 Rai 1 HD.it
+Rai 1 HD 101.it
+Rai1HD101.it
 
 Rai 2:
 Rai 2
@@ -24,6 +26,8 @@ Rai2
 Rai2 HD
 Rai2.it
 Rai 2 HD.it
+Rai 2 HD 102.it
+Rai2HD102.it
 
 Rai 3:
 Rai 3
@@ -37,6 +41,8 @@ Rai3
 Rai3 HD
 Rai3.it
 Rai 3 HD.it
+Rai 3 HD 103.it
+Rai3HD103.it
 
 Rete 4:
 Rete 4
@@ -74,6 +80,7 @@ Italia.1.it
 Italia1
 Italia1.it
 Italia 1 HD.it
+ItaliaUno.it
 
 LA7:
 LA 7.it
@@ -123,6 +130,8 @@ Rai.4..5021.it
 Rai4
 Rai4.it
 Rai 4.it
+Rai 4 5021.it
+Rai45021.it
 
 Iris:
 Iris
@@ -153,6 +162,8 @@ Rai.5..5023.it
 Rai5
 Rai5.it
 Rai 5.it
+Rai 5 5023.it
+Rai55023.it
 
 Rai Movie:
 Rai Movie
@@ -164,6 +175,8 @@ Rai Movie SD
 Rai.Movie..5024.it
 RaiMovie
 RaiMovie.it
+Rai Movie 5024.it
+RaiMovie5024.it
 
 Rai Premium:
 Rai Premium
@@ -175,6 +188,8 @@ Rai.Premium..5025.it
 RaiPremium
 RaiPremium.it
 Rai Premium.it
+Rai Premium 5025.it
+RaiPremium5025.it
 
 Italia 2:
 Italia 2
@@ -187,6 +202,9 @@ Italia.2.it
 Italia2
 Italia2.it
 Mediaset Italia Due.it
+MediasetItaliaDue.it
+Mediaset Italia2.it
+MediasetItalia2.it
 
 Mediaset Extra:
 Mediaset Extra
@@ -229,6 +247,9 @@ Canale 20
 Mediaset 20.it
 canale 20.it
 Mediaset20.it
+20 Mediaset.it
+20Mediaset.it
+Canale20.it
 
 Rai Sport:
 Rai Sport
@@ -247,6 +268,10 @@ RaiSport1
 RaiSport1.it
 Rai Sport1.it
 Rai Sport HD.it
+RAI Sport 227.it
+RAISport227.it
+Rai Sport +.it
+RaiSportPlus.it
 
 Focus:
 Focus
@@ -263,6 +288,8 @@ Rai Storia SD
 Rai.Storia..5054.it
 RaiStoria
 RaiStoria.it
+Rai Storia 5054.it
+RaiStoria5054.it
 
 Rai News 24:
 RAI 24 News.it
@@ -274,6 +301,8 @@ RaiNews24.it
 Rai News 24 HD.it
 RaiNews.it
 Rai News 24.it
+Rai News 24 508.it
+RaiNews24508.it
 
 TGcom24:
 Mediaset Tgcom24.it
@@ -285,6 +314,7 @@ TgCom24 HD
 TgCom24 HD.it
 TgCom24.it
 Tgcom24.it
+MediasetTgcom24.it
 
 Rai Scuola:
 Rai Scuola
@@ -307,6 +337,8 @@ Twenty Seven
 Twenty Seven.it
 TwentySeven.it
 Twentyseven
+27 Twentyseven.it
+27Twentyseven.it
 
 DMAX:
 D Max.it
@@ -331,6 +363,7 @@ La 7d Full HD
 La 7d HD
 La 7d SD
 LA7.CINEMA.it
+LA7Cinema.it
 
 
 wedotv Movies:
@@ -411,6 +444,7 @@ Warner Tv.it
 Warner.TV.it
 WarnerTV.it
 Discovery.Channel.it
+DiscoveryChannel.it
 
 Giallo:
 GIALLO
@@ -438,6 +472,8 @@ Top Crime SD
 Top Crime.it
 Topcrime.it
 Top.Crime.it
+TOPcrime HD 168.it
+TOPcrimeHD168.it
 
 Boing:
 Boing FHD
@@ -448,6 +484,7 @@ Boing Plus.it
 Boing SD
 Boing.it
 Boing
+BoingPlus.it
 
 Cartoonito:
 CARTOONITO
@@ -465,6 +502,8 @@ Rai gulp.it
 Rai.Gulp..5042.it
 RaiGulp
 RaiGulp.it
+Rai Gulp 5042.it
+RaiGulp5042.it
 
 Rai Yoyo:
 Rai YoYo
@@ -476,6 +515,8 @@ Rai Yoyo SD
 Rai.Yoyo..5043.it
 RaiYoyo
 RaiYoyo.it
+Rai Yoyo 5043.it
+RaiYoyo5043.it
 
 Frisbee:
 -frisbee-.it
@@ -498,6 +539,7 @@ Mezzo.it
 
 RDS Social TV:
 Rds Social Tv.it
+RdsSocialTv.it
 
 EQUtv:
 EQU TV.it
@@ -513,9 +555,12 @@ ACISportTv.it
 Solo Calcio:
 Si Solo Calcio.it
 Solocalcio.it.it
+SiSoloCalcio.it
+Solocalcio.it
 
 Marcopolo Travel TV:
 Marcopolo Travel.it
+MarcopoloTravel.it
 
 HGTV:
 HGTV  HomeAndGarden.it
@@ -525,6 +570,9 @@ HGTV IT.it
 HGTV.HD..418.it
 HGTV.it
 Home And Garden TV.it
+HGTV - HomeAndGarden.it
+HGTVHomeAndGarden.it
+HomeAndGardenTV.it
 
 Euronews:
 Euronews.it
@@ -538,6 +586,7 @@ Motor Trend.it
 Motor.Trend.it
 Motor.Trend.HD..419.it
 MotorTrend.it
+DiscoveryTurbo.it
 
 wedotv Big Stories:
 Wedo Big Stories
@@ -552,6 +601,7 @@ Radio Italia Live TV: (no additional aliases)
 Radio Kiss Kiss TV: (no additional aliases)
 
 Radio Zeta TV: (no additional aliases)
+WedoBigStories.it
 
 Radio Freccia TV:
 RADIOFRECCIA HD
@@ -595,6 +645,7 @@ Al Jazeera Intl. HD
 Al Jazeera Intl. HD.it
 Al.Jazeera.Intl..HD.it
 AlJazeeraIntl.it
+AlJazeeraInternational.it
 
 TRT World:
 Trtworld.it
@@ -607,6 +658,9 @@ NHK.World.TV.HD.it
 Nhk World.it
 
 FREEДОМ: (no additional aliases)
+NHK World TV.it
+NHKWorldTV.it
+NhkWorld.it
 
 France 24 en français:
 France 24 Francais HD
@@ -618,6 +672,8 @@ France24Fr.it
 France24Francais.it
 
 DIM: (no additional aliases)
+France 24 Francais.it
+France24.it
 
 Al Jazeera:
 AlJazeera.it
@@ -653,6 +709,7 @@ KBS World:
 Kbs World.it
 
 CCTV-4 Europe: (no additional aliases)
+KbsWorld.it
 
 Sky Uno:
 Sky Uno
@@ -674,6 +731,9 @@ SkyUno+.it
 SkyUno+1.it
 Sky.Uno.+1.it
 Sky Uno +1.it
+Sky Uno +.it
+SkyUnoPlus.it
+SkyUnoPlus1.it
  
 Sky Atlantic:
 Sky Atlantic
@@ -732,6 +792,7 @@ Sky.Documentaries.it
 Sky Adventure:
 Sky Adventure.it
 Sky.Adventure.it
+SkyAdventure.it
 
 Sky Arte:
 Sky Arte FHD
@@ -753,6 +814,7 @@ Classica HD.it
 Classica.it
 Sky Classica.it
 Classica.HD.it
+SkyClassica.it
 
 Comedy Central:
 Comedy Central
@@ -879,6 +941,7 @@ Sky.Sport.Legend.it
 Sky Sport Mix:
 Sky Sport Mix.it
 Sky.Sport.Mix.it
+SkySportMix.it
 
 SuperTennis:
 Super Tennis HD.it
@@ -895,6 +958,7 @@ DAZN.1.it.it
 Dazn1Linear.it
 ZONADAZN.it
 Zona Dazn.it
+DAZN1.it
 
 Zona DAZN 2:
 ZONADAZN2.it
@@ -915,6 +979,7 @@ Myzen Tv.it
 
 Travel XP:
 Travelxp 4K.it
+Travelxp.it
 
 Milan TV:
 Milan TV.it
@@ -934,6 +999,8 @@ Caccia &amp; Pesca FHD
 Caccia &amp; Pesca Full HD
 Caccia &amp; Pesca HD
 Caccia &amp; Pesca SD
+CACCIA e Pesca.it
+CACCIAEPesca.it
   
 Pesca:
 Pesca & Caccia
@@ -945,63 +1012,84 @@ Pesca &amp; Caccia FHD
 Pesca &amp; Caccia Full HD
 Pesca &amp; Caccia HD
 Pesca &amp; Caccia SD
+PescaECaccia.it
  
 Sky Sport 251:
 Sky Sport HD 1.it
 Sky.Sport..251.it
 SkySport251.it
+Sky Sport 251.it
+SkySportHD1.it
 
 Sky Sport 252:
 Sky Sport HD 2.it
 Sky.Sport..252.it
 SkySport252.it
+Sky Sport 252.it
+SkySportHD2.it
 
 Sky Sport 253:
 Sky Sport HD 3.it
 Sky.Sport..253.it
   SkySport253.it
+Sky Sport 253.it
+SkySportHD3.it
 
 Sky Sport 254:
 Sky Sport HD 4.it
 Sky.Sport..254.it
   SkySport254.it
+Sky Sport 254.it
+SkySportHD4.it
 
 Sky Sport 255:
 Sky Sport HD 5.it
 Sky.Sport..255.it
 SkySport255.it
+Sky Sport 255.it
+SkySportHD5.it
 
 Sky Sport 256:
 Sky Sport HD 6.it
 Sky.Sport..256.it
 SkySport256.it
+Sky Sport 256.it
+SkySportHD6.it
 
 Sky Sport 257:
 Sky Sport HD 7.it
 Sky.Sport..257.it
 SkySport257.it
+Sky Sport 257.it
+SkySportHD7.it
 
 Sky Sport 258:
 Sky Sport HD 8.it
 Sky.Sport..258.it
 SkySport258.it
+Sky Sport 258.it
+SkySportHD8.it
 
 Sky Sport 259:
 Sky Sport HD 9.it
 Sky.Sport..259.it
 SkySport259.it
+Sky Sport 259.it
+SkySportHD9.it
   
 Sky Sport 260:
 SkySport260.it
 Sky.Calcio.10..260.it
 Sky Calcio 10.it
 Sky Sport HD 10.it
+Sky Sport 260.it
    
 Sky Sport 261:
 SkySport261.it
 Sky Calcio 11.it
 Sky.Calcio.11..261.it
 Sky Sport HD 11.it
+Sky Sport 261.it
 
 Sky Sport 261:
 Sky Sport HD 12.it
@@ -1117,6 +1205,7 @@ Sky Cinema Uno Full HD +1
 Sky Cinema Uno Full HD +24
 Sky Cinema Uno HD +1
 Sky Cinema Uno HD +24
+SkyCinemaUnoPlus24.it
   
 Sky Cinema Due +24:
 Sky Cinema Due +1
@@ -1137,10 +1226,12 @@ Sky Cinema Due +24.it
 SkyCinemaDue+24.it
 Sky Cinema Due +24 HD.it
 Sky.Cinema.Due.+24.it
+SkyCinemaDuePlus24.it
 
 Value 24 TV:
 VALUE 24 TV.it
 VALUE.24.TV.it
+VALUE24TV.it
 
 Sky TG24:
 SKY TG24.it
@@ -1202,6 +1293,7 @@ Arirang TV: (no additional aliases)
 France 24 Français: (no additional aliases)
 
 Deutsche Welle: (no additional aliases)
+Al Jazeera Intl.it
 
 San Marino RTV:
 SMtv San Marino.it
@@ -1225,6 +1317,7 @@ TRT Arabi: (no additional aliases)
 Al Masriyah: (no additional aliases)
 
 Tunis 7: (no additional aliases)
+SMtvSanMarino.it
 
 DeA Kids:
 DeA Kids.it
@@ -1241,6 +1334,7 @@ Nick Junior.it
 NickJr.it
 Nick.Jr.it
 Nick Jr..it
+NickJunior.it
 
 Nickelodeon:
 Nickelodeon
@@ -1294,299 +1388,397 @@ DAZN2.it
 
 DAZN 3:
 DAZN3.it
+DAZN 3.it
 
 DAZN 4:
 DAZN4.it
+DAZN 4.it
 
 DAZN 5:
 DAZN5.it
+DAZN 5.it
 
 DAZN 6:
 DAZN6.it
+DAZN 6.it
 
 DAZN 7:
 DAZN7.it
+DAZN 7.it
 
 DAZN 8:
 DAZN8.it
+DAZN 8.it
 
 DAZN 9:
 DAZN9.it
+DAZN 9.it
 
 DAZN 10:
 DAZN10.it
+DAZN 10.it
 
 DAZN 11:
 DAZN11.it
+DAZN 11.it
 
 
 DAZN 12:
 DAZN12.it
+DAZN 12.it
 
 DAZN 13:
 DAZN13.it
+DAZN 13.it
 
 DAZN 14:
 DAZN14.it
+DAZN 14.it
 
 DAZN 15:
 DAZN15.it
+DAZN 15.it
 
 DAZN 16:
 DAZN16.it
+DAZN 16.it
 
 DAZN 17:
 DAZN17.it
+DAZN 17.it
 
 DAZN 18:
 DAZN18.it
+DAZN 18.it
 
 DAZN 19:
 DAZN19.it
+DAZN 19.it
 
 DAZN 20:
 DAZN20.it
+DAZN 20.it
 
 DAZN 21:
 DAZN21.it
+DAZN 21.it
 
 DAZN 22:
 DAZN22.it
+DAZN 22.it
 
 DAZN 23:
 DAZN23.it
+DAZN 23.it
 
 DAZN 24:
 DAZN24.it
+DAZN 24.it
 
 DAZN 25:
 DAZN25.it
+DAZN 25.it
 
 DAZN 26:
 DAZN26.it
+DAZN 26.it
 
 DAZN 27:
 DAZN27.it
+DAZN 27.it
 
 DAZN 28:
 DAZN28.it
+DAZN 28.it
 
 DAZN 29:
 DAZN29.it
+DAZN 29.it
 
 DAZN 30:
 DAZN30.it
+DAZN 30.it
 
 DAZN 31:
 DAZN31.it
+DAZN 31.it
 
 DAZN 32:
 DAZN32.it
+DAZN 32.it
 
 DAZN 33:
 DAZN33.it
+DAZN 33.it
 
 DAZN 34:
 DAZN34.it
+DAZN 34.it
 
 DAZN 35:
 DAZN35.it
+DAZN 35.it
 
 DAZN 36:
 DAZN36.it
+DAZN 36.it
 
 DAZN 37:
 DAZN37.it
+DAZN 37.it
 
 DAZN 38:
 DAZN38.it
+DAZN 38.it
 
 DAZN 39:
 DAZN39.it
+DAZN 39.it
 
 DAZN 40:
 DAZN40.it
+DAZN 40.it
 
 DAZN 41:
 DAZN41.it
+DAZN 41.it
 
 DAZN 42:
 DAZN42.it
+DAZN 42.it
 
 DAZN 43:
 DAZN43.it
+DAZN 43.it
 
 DAZN 44:
 DAZN44.it
+DAZN 44.it
 
 DAZN 45:
 DAZN45.it
+DAZN 45.it
 
 DAZN 46:
 DAZN46.it
+DAZN 46.it
 
 DAZN 47:
 DAZN47.it
+DAZN 47.it
 
 DAZN 48:
 DAZN48.it
+DAZN 48.it
 
 DAZN 49:
 DAZN49.it
+DAZN 49.it
 
 DAZN 50:
 DAZN50.it
+DAZN 50.it
 
 DAZN 51:
 DAZN51.it
+DAZN 51.it
 
 DAZN 52:
 DAZN52.it
+DAZN 52.it
 
 DAZN 53:
 DAZN53.it
+DAZN 53.it
 
 
 DAZN 54:
 DAZN54.it
+DAZN 54.it
 
 DAZN 55:
 DAZN55.it
+DAZN 55.it
 
 DAZN 56:
 DAZN56.it
+DAZN 56.it
 
 DAZN 57:
 DAZN57.it
+DAZN 57.it
 
 DAZN 58:
 DAZN58.it
+DAZN 58.it
 
 DAZN 59:
 DAZN59.it
+DAZN 59.it
 
 DAZN 60:
 DAZN60.it
+DAZN 60.it
 
 DAZN 61:
 DAZN61.it
+DAZN 61.it
 
 DAZN 62:
 DAZN62.it
+DAZN 62.it
 
 DAZN 63:
 DAZN63.it
+DAZN 63.it
 
 DAZN 64:
 DAZN64.it
+DAZN 64.it
 
 DAZN 65:
 DAZN65.it
+DAZN 65.it
 
 DAZN 66:
 DAZN66.it
+DAZN 66.it
 
 DAZN 67:
 DAZN67.it
+DAZN 67.it
 
 DAZN 68:
 DAZN68.it
+DAZN 68.it
 
 DAZN 69:
 DAZN69.it
+DAZN 69.it
 
 DAZN 70:
 DAZN70.it
+DAZN 70.it
 
 DAZN 71:
 DAZN71.it
+DAZN 71.it
 
 DAZN 72:
 DAZN72.it
+DAZN 72.it
 
 DAZN 73:
 DAZN73.it
+DAZN 73.it
 
 DAZN 74:
 DAZN74.it
+DAZN 74.it
 
 DAZN 75:
 DAZN75.it
+DAZN 75.it
 
 DAZN 76:
 DAZN76.it
+DAZN 76.it
 
 DAZN 77:
 DAZN77.it
+DAZN 77.it
 
 DAZN 78:
 DAZN78.it
+DAZN 78.it
 
 DAZN 79:
 DAZN79.it
+DAZN 79.it
 
 DAZN 80:
 DAZN80.it
+DAZN 80.it
 
 DAZN 81:
 DAZN81.it
+DAZN 81.it
 
 DAZN 82:
 DAZN82.it
+DAZN 82.it
 
 DAZN 83:
 DAZN83.it
+DAZN 83.it
 
 DAZN 84:
 DAZN84.it
+DAZN 84.it
 
 DAZN 85:
 DAZN85.it
+DAZN 85.it
 
 DAZN 86:
 DAZN86.it
+DAZN 86.it
 
 DAZN 87:
 DAZN87.it
+DAZN 87.it
 
 DAZN 88:
 DAZN88.it
+DAZN 88.it
 
 DAZN 89:
 DAZN89.it
+DAZN 89.it
 
 DAZN 90:
 DAZN90.it
+DAZN 90.it
 
 DAZN 91:
 DAZN91.it
+DAZN 91.it
 
 DAZN 92:
 DAZN92.it
+DAZN 92.it
 
 DAZN 93:
 DAZN93.it
+DAZN 93.it
 
 DAZN 94:
 DAZN94.it
+DAZN 94.it
 
 DAZN 95:
 DAZN95.it
+DAZN 95.it
 
 DAZN 96:
 DAZN96.it
+DAZN 96.it
 
 DAZN 97:
 DAZN97.it
+DAZN 97.it
 
 DAZN 98:
 DAZN98.it
+DAZN 98.it
 
 DAZN 99:
 DAZN99.it
+DAZN 99.it
 
 DAZN 100:
 DAZN100.it
+DAZN 100.it
 
 7 Gold:
 7 Gold.it
@@ -1659,12 +1851,18 @@ LazioStyleCh.it
 
 Mediaset Italia - America:
 Mediaset.Italia.-.America.it
+Mediaset Italia - America.it
+MediasetItaliaAmerica.it
 
 Mediaset Italia - Australia e Asia:
 Mediaset.Italia.-.Australia.e.Asia.it
+Mediaset Italia - Australia e Asia.it
+MediasetItaliaAustraliaEAsia.it
 
 Mediaset Italia - Europa e Africa:
 Mediaset.Italia.-.Europa.e.Africa.it
+Mediaset Italia - Europa e Africa.it
+MediasetItaliaEuropaEAfrica.it
 
 Museum 4K:
 Museum 4K.it
@@ -1880,6 +2078,7 @@ Rsi La1 FHD
 Rsi La1 Full HD
 Rsi La1 HD
 Rsi La1 SD
+RSI LA 1.it
 
 RSI LA2:
 Rsi La2 FHD
@@ -1890,11 +2089,13 @@ Rsi La2
 RSI LA2.it
 RSILA2.it
 Rsi La2.it
+RSI LA 2.it
 
 Radio 105:
 Radio 105 TV
 Radio.105.it
 Radio 105.it
+Radio105.it
 
 Roma TV:
 RomaTV.it
@@ -1909,6 +2110,7 @@ Sportitalia.it
 
 Sky Cinema Cult:
 Sky Cinema Cult.it
+SkyCinemaCult.it
 
 Telecampione:
 Telecampione.it
@@ -1942,6 +2144,7 @@ Eclutch Live.it
 
 Matt Damon Collection:
 Matt Damon Collection.it
+MattDamonCollection.it
 
 Fox:
 Fox
@@ -1987,11 +2190,13 @@ Top Calcio 24:
 Top Calcio 24
 Top Calcio 24.it
 Top.Calcio.24.it
+TopCalcio24.it
   
 Radio Italia Trend TV:
 RadioItaliaTrendTv.it
 Radio.Italia.Trend.Tv.HD.it
 Radio Italia Trend Tv HD.it
+Radio Italia Trend Tv.it
   
 Fox Business:
 FoxBusiness.it
@@ -2005,104 +2210,154 @@ Fox News.it
 
 ATALANTA:
 ATALANTA.SerieA
+SERIEA - ATALANTA.it
+SERIEAATALANTA.it
 
 BOLOGNA:
 BOLOGNA.SerieA
+SERIEA - BOLOGNA.it
+SERIEABOLOGNA.it
 
 CAGLIARI:
 CAGLIARI.SerieA
+SERIEA - CAGLIARI.it
+SERIEACAGLIARI.it
 
 COMO:
 COMO.SerieA
+SERIEA - COMO.it
+SERIEACOMO.it
 
 CREMONESE:
 CREMONESE.SerieA
+SERIEA - CREMONESE.it
+SERIEACREMONESE.it
 
 FIORENTINA:
 FIORENTINA.SerieA
+SERIEA - FIORENTINA.it
+SERIEAFIORENTINA.it
 
 GENOA:
 GENOA.SerieA
+SERIEA - GENOA.it
+SERIEAGENOA.it
 
 HELLAS VERONA:
 HELLASVERONA.SerieA
+SERIEA - HELLAS VERONA.it
+SERIEAHELLASVERONA.it
 
 INTER:
 INTER.SerieA
+SERIEA - INTER.it
+SERIEAINTER.it
 
 JUVENTUS:
 JUVENTUS.SerieA
+SERIEA - JUVENTUS.it
+SERIEAJUVENTUS.it
 
 LAZIO:
 LAZIO.SerieA
+SERIEA - LAZIO.it
+SERIEALAZIO.it
 
 LECCE:
 LECCE.SerieA
+SERIEA - LECCE.it
+SERIEALECCE.it
 
 MILAN:
 MILAN.SerieA
+SERIEA - MILAN.it
+SERIEAMILAN.it
 
 NAPOLI:
 NAPOLI.SerieA
+SERIEA - NAPOLI.it
+SERIEANAPOLI.it
 
 PARMA:
 PARMA.SerieA
+SERIEA - PARMA.it
+SERIEAPARMA.it
 
 PISA:
 PISA.SerieA
+SERIEA - PISA.it
+SERIEAPISA.it
 
 ROMA:
 ROMA.SerieA
+SERIEA - ROMA.it
+SERIEAROMA.it
 
 SASSUOLO:
 SASSUOLO.SerieA
+SERIEA - SASSUOLO.it
+SERIEASASSUOLO.it
 
 TORINO:
 TORINO.SerieA
+SERIEA - TORINO.it
+SERIEATORINO.it
 
 UDINESE:
 UDINESE.SerieA
+SERIEA - UDINESE.it
+SERIEAUDINESE.it
 
 Boomerang +1:
 Boomerang+1.it
 Boomerang.+1.it
 Boomerang +1.it
+BoomerangPlus1.it
 
 Comedy +1:
 Comedy+1.it
 Comedy.+1.it
 Comedy +1.it
+ComedyPlus1.it
 
 DeAKids +1:
 DeAKids+1.it
 DeAKids +1.it
+DeAKidsPlus1.it
 
 Discovery +1:
 Discovery+1.it
 Discovery.+1.it
 Discovery +1.it
+DiscoveryPlus1.it
 
 History +1:
 History+1.it
 History.+1.it
 History +1.it
+HistoryPlus1.it
 
 Nickelodeon +1:
 Nickelodeon+1.it
 Nickelodeon.+1.it
 Nickelodeon +1.it
+NickelodeonPlus1.it
 
 SkyAtlantic +1:
 SkyAtlantic+1.it
 Sky Atlantic +1.it
+SkyAtlanticPlus1.it
 
 SkySerie +1:
 SkySerie+1.it
 Sky Serie +1.it
+SkySeriePlus1.it
 
 Cartoon Network +1:
 Cartoon Network +1.it
 Cartoon+1.it
+Cartoon +1.it
+CartoonPlus1.it
 
 DeA Kids +1:
 DeAKids.+1.it
@@ -2110,6 +2365,8 @@ DeAKids.+1.it
 Sky Arte +1:
 Sky.Arte.+1.it
 SkyArte+1.it
+Sky Arte +1.it
+SkyArtePlus1.it
 
 Sky Documentaries +1:
 Sky.Documentaries.+1.it
@@ -2119,12 +2376,15 @@ SkyDocumentaries+1.it
 Sky Investigation +1
 Sky.Investigation.+1.HD.it
 Sky Investigation +1 HD.it
+SkyDocumentariesPlus1.it
 
 Nick Jr. +1:
 Nick Jr. +1
 Nick.Jr..+1.it
 Nick Jr. +1.it
 NickJr+1.it
+Nick Jr +1.it
+NickJrPlus1.it
 
 Esport 24.it:
 Esport 24.it
@@ -2137,3 +2397,26 @@ Prime Video
 Prime Video.it
 Amazon Prime Video
 
+CI Crime Investigation:
+CI Crime Investigation.it
+CICrimeInvestigation.it
+
+ClubTV:
+ClubTV.it
+
+Italiana:
+Italiana.it
+
+Museum:
+Museum.it
+
+Rai:
+Rai.it
+
+San Marino RTV Sport:
+San Marino RTV Sport.it
+SanMarinoRTVSport.it
+
+Sky Collection:
+Sky Collection.it
+SkyCollection.it
