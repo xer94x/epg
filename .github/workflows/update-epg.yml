@@ -23,14 +23,7 @@ env:
     https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz
     http://epg-guide.com/it.gz
     https://www.free-epg.de/api/epg?country=IT
-    https://www.open-epg.com/files/italy1.xml.gz
-    https://www.open-epg.com/files/italy2.xml.gz
-    https://www.open-epg.com/files/italy3.xml.gz
-    https://www.open-epg.com/files/italy4.xml.gz
-    https://www.open-epg.com/files/italy5.xml.gz
-    https://www.open-epg.com/files/italy6.xml.gz
-    https://www.open-epg.com/files/italy7.xml.gz
-    https://www.open-epg.com/files/italy8.xml.gz
+    https://www.open-epg.com/files/italy.xml.gz
 
 jobs:
   update:
@@ -45,6 +38,8 @@ jobs:
         run: |
           set +e
           mkdir -p epg
+          # vecchie fonti open-epg non piu' usate
+          rm -f epg/open-epg_italy[1-8].gz
 
           ok_count=0
           fail_count=0
@@ -183,7 +178,7 @@ jobs:
 
           # Traccia script e riferimento (solo se modificati), sempre i gz
           git add scripts/merge_epg.py riferimento.txt 2>/dev/null || true
-          git add epg/*.gz 2>/dev/null || true
+          git add -A 'epg/*.gz' 2>/dev/null || true
           git add channel_matches.json 2>/dev/null || true
 
           if git diff --cached --quiet; then
@@ -192,3 +187,4 @@ jobs:
             git commit -m "EPG aggiornato $(date -u '+%Y-%m-%d %H:%M UTC') [OK=$EPG_OK_COUNT FAIL=$EPG_FAIL_COUNT merged=$(( EPG_MERGED_SIZE / 1024 ))KB]"
             git push
           fi
+
