@@ -3,7 +3,7 @@
 merge_epg.py
 Legge tutti i file .gz EPG dalla cartella epg/, normalizza i channel id
 leggendo la mappa degli alias da riferimento.txt, e produce epg/merged_epg.xml.gz
-scegliendo per ogni canale la fonte con più informazioni.
+scegliendo per ogni canale, tra le fonti aggiornate, quella con più informazioni.
 
 IMPORTANTE: vengono inclusi SOLO i canali presenti in riferimento.txt.
 
@@ -164,6 +164,40 @@ def filter_timezone(prog_list: list) -> tuple[list, str]:
         return prog_list, "only_utc"
     else:
         return prog_list, "no_offset"
+
+
+# ---------------------------------------------------------------------------
+# Freschezza: una fonte ferma non deve vincere solo perche' ha schede ricche
+# ---------------------------------------------------------------------------
+
+PAST_KEEP       = timedelta(days=1)    # programmi finiti da piu' tempo: scartati
+COVERAGE_WINDOW = timedelta(hours=24)  # finestra futura su cui si misura la copertura
+MIN_COVERAGE    = 0.7                  # frazione minima rispetto alla fonte che copre di piu'
+
+
+def drop_old(prog_list: list, now: datetime) -> list:
+    out = []
+    for p in prog_list:
+        end = _parse_ts(p.get("stop", "")) or _parse_ts(p.get("start", ""))
+        if end is not None and end > now - PAST_KEEP:
+            out.append(p)
+    return out
+
+
+def coverage(prog_list: list, now: datetime) -> float:
+    """Secondi delle prossime 24 ore coperti dai programmi (senza contare i doppioni)."""
+    limit = now + COVERAGE_WINDOW
+    spans = sorted(
+        (max(s, now), min(e, limit))
+        for p in prog_list
+        if (s := _parse_ts(p.get("start", ""))) and (e := _parse_ts(p.get("stop", "") or p.get("start", "")))
+    )
+    total, last = 0.0, now
+    for s, e in spans:
+        if e > last:
+            total += (e - max(s, last)).total_seconds()
+            last = e
+    return total
 
 
 # ---------------------------------------------------------------------------
@@ -693,6 +727,8 @@ def merge_epg(epg_dir: str, output_path: str, ref_path: str, matches_path: str |
     # per_channel_sources[cid] = lista di (avg_score, prog_list_filtrata, tz_type, fname)
     per_channel_sources: dict[str, list[tuple[float, list, str, str]]] = defaultdict(list)
 
+    now = datetime.now(timezone.utc)
+
     for gz_path in gz_files:
         fname = os.path.basename(gz_path)
         print(f"  Parsing: {fname} ... ", end="", flush=True)
@@ -712,7 +748,8 @@ def merge_epg(epg_dir: str, output_path: str, ref_path: str, matches_path: str |
             if not prog_list:
                 continue
 
-            filtered_list, tz_type = filter_timezone(prog_list)
+            # prima via i programmi vecchi, poi il filtro fuso
+            filtered_list, tz_type = filter_timezone(drop_old(prog_list, now))
 
             if not filtered_list:
                 continue
@@ -734,7 +771,11 @@ def merge_epg(epg_dir: str, output_path: str, ref_path: str, matches_path: str |
     wins_per_source: dict[str, int] = defaultdict(int)
 
     for cid, sources in per_channel_sources.items():
-        best_score, best_list, best_tz, best_fname = max(sources, key=lambda x: x[0])
+        # prima la copertura delle prossime 24 ore, poi la ricchezza delle schede
+        cov = [coverage(src[1], now) for src in sources]
+        top = max(cov)
+        eligible = [src for src, c in zip(sources, cov) if c >= top * MIN_COVERAGE]
+        best_score, best_list, best_tz, best_fname = max(eligible, key=lambda x: x[0])
         best_programmes[cid] = best_list
         wins_per_source[best_fname] += 1
 
