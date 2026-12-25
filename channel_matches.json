@@ -2,12 +2,12 @@
   "channels": {
     "Zona DAZN 2": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-plus/",
-      "fetched": "2026-12-24T20:45Z",
+      "fetched": "2026-12-25T07:14Z",
       "matches": []
     },
     "DAZN Italia": {
       "url": "https://www.livesoccertv.com/channels/dazn-italy/",
-      "fetched": "2026-12-24T20:45Z",
+      "fetched": "2026-12-25T07:14Z",
       "matches": [
         {
           "home": "Aldershot Town",
@@ -274,90 +274,212 @@
     },
     "Sky Sport Uno": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-uno/",
-      "fetched": "2026-12-24T20:45Z",
-      "matches": []
+      "fetched": "2026-12-25T07:15Z",
+      "matches": [
+        {
+          "home": "Aston Villa",
+          "away": "Leeds United",
+          "date": "2026-12-26",
+          "time_page": "07:30",
+          "start_utc": "2026-12-26T12:30Z",
+          "competition": "Premier League",
+          "url": "/match/aston-villa-vs-leeds-united/26jdf#5661190"
+        },
+        {
+          "home": "Everton",
+          "away": "Manchester City",
+          "date": "2026-12-29",
+          "time_page": "15:15",
+          "start_utc": "2026-12-29T20:15Z",
+          "competition": "Premier League",
+          "url": "/match/everton-vs-manchester-city/17rse#5661203"
+        }
+      ]
     },
     "Sky Sport Calcio": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-serie-a/",
-      "fetched": "2026-12-24T20:46Z",
-      "matches": []
+      "fetched": "2026-12-25T07:15Z",
+      "matches": [
+        {
+          "home": "Aston Villa",
+          "away": "Leeds United",
+          "date": "2026-12-26",
+          "time_page": "07:30",
+          "start_utc": "2026-12-26T12:30Z",
+          "competition": "Premier League",
+          "url": "/match/aston-villa-vs-leeds-united/26jdf#5661190"
+        },
+        {
+          "home": "Tottenham Hotspur",
+          "away": "AFC Bournemouth",
+          "date": "2026-12-26",
+          "time_page": "10:00",
+          "start_utc": "2026-12-26T15:00Z",
+          "competition": "Premier League",
+          "url": "/match/tottenham-hotspur-vs-afc-bournemouth/30nni#5661199"
+        },
+        {
+          "home": "Hull City",
+          "away": "Liverpool",
+          "date": "2026-12-26",
+          "time_page": "12:30",
+          "start_utc": "2026-12-26T17:30Z",
+          "competition": "Premier League",
+          "url": "/match/hull-city-vs-liverpool/17tci#5661195"
+        },
+        {
+          "home": "Newcastle United",
+          "away": "Manchester City",
+          "date": "2026-12-26",
+          "time_page": "15:00",
+          "start_utc": "2026-12-26T20:00Z",
+          "competition": "Premier League",
+          "url": "/match/manchester-city-vs-newcastle-united/1e8ea#5661198"
+        },
+        {
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "date": "2026-12-27",
+          "time_page": "09:00",
+          "start_utc": "2026-12-27T14:00Z",
+          "competition": "Premier League",
+          "url": "/match/chelsea-vs-coventry-city/1doel#5661191"
+        },
+        {
+          "home": "Manchester United",
+          "away": "Nottingham Forest",
+          "date": "2026-12-27",
+          "time_page": "11:30",
+          "start_utc": "2026-12-27T16:30Z",
+          "competition": "Premier League",
+          "url": "/match/manchester-united-vs-nottingham-forest/1ebqm#5661197"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "date": "2026-12-27",
+          "time_page": "14:00",
+          "start_utc": "2026-12-27T19:00Z",
+          "competition": "Premier League",
+          "url": "/match/arsenal-vs-crystal-palace/1dg40#5661192"
+        },
+        {
+          "home": "Tottenham Hotspur",
+          "away": "Brighton & Hove Albion",
+          "date": "2026-12-29",
+          "time_page": "14:30",
+          "start_utc": "2026-12-29T19:30Z",
+          "competition": "Premier League",
+          "url": "/match/tottenham-hotspur-vs-brighton-hove-albion/26vwr#5661209"
+        }
+      ]
     },
     "Sky Sport Max": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-collection/",
-      "fetched": "2026-12-24T20:46Z",
+      "fetched": "2026-12-25T07:15Z",
       "matches": []
     },
     "Sky Sport Arena": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-arena-italy/",
-      "fetched": "2026-12-24T20:46Z",
+      "fetched": "2026-12-25T07:15Z",
       "matches": []
     },
     "Sky Sport 251": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-1/",
-      "fetched": "2026-12-24T20:46Z",
-      "matches": []
+      "fetched": "2026-12-25T07:16Z",
+      "matches": [
+        {
+          "home": "Fulham",
+          "away": "Brighton & Hove Albion",
+          "date": "2026-12-26",
+          "time_page": "10:00",
+          "start_utc": "2026-12-26T15:00Z",
+          "competition": "Premier League",
+          "url": "/match/fulham-vs-brighton-hove-albion/26f6v#5661194"
+        }
+      ]
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2026-12-24T20:47Z",
-      "matches": []
+      "fetched": "2026-12-25T07:16Z",
+      "matches": [
+        {
+          "home": "Ipswich Town",
+          "away": "Brentford",
+          "date": "2026-12-26",
+          "time_page": "10:00",
+          "start_utc": "2026-12-26T15:00Z",
+          "competition": "Premier League",
+          "url": "/match/ipswich-town-vs-brentford/2eopk#5661196"
+        }
+      ]
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2026-12-24T20:47Z",
-      "matches": []
+      "fetched": "2026-12-25T07:16Z",
+      "matches": [
+        {
+          "home": "Everton",
+          "away": "Sunderland",
+          "date": "2026-12-26",
+          "time_page": "10:00",
+          "start_utc": "2026-12-26T15:00Z",
+          "competition": "Premier League",
+          "url": "/match/everton-vs-sunderland/17y18#5661193"
+        }
+      ]
     },
     "Zona DAZN": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-italy/",
-      "fetched": "2026-12-24T20:45Z",
+      "fetched": "2026-12-25T07:14Z",
       "matches": []
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2026-12-24T20:47Z",
+      "fetched": "2026-12-25T07:16Z",
       "matches": []
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2026-12-24T20:48Z",
+      "fetched": "2026-12-25T07:17Z",
       "matches": []
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2026-12-24T20:48Z",
+      "fetched": "2026-12-25T07:17Z",
       "matches": []
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2026-12-24T20:48Z",
+      "fetched": "2026-12-25T07:17Z",
       "matches": []
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2026-12-24T20:48Z",
+      "fetched": "2026-12-25T07:17Z",
       "matches": []
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2026-12-24T20:49Z",
+      "fetched": "2026-12-25T07:18Z",
       "matches": []
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2026-12-24T20:49Z",
+      "fetched": "2026-12-25T07:18Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2026-12-24T20:49Z",
+      "fetched": "2026-12-25T07:18Z",
       "matches": []
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2026-12-24T20:49Z",
+      "fetched": "2026-12-25T07:19Z",
       "matches": []
     }
   },
-  "updated": "2026-12-24T20:49Z",
+  "updated": "2026-12-25T07:19Z",
   "page_timezone": "America/New_York"
 }
