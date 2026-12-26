@@ -2,12 +2,12 @@
   "channels": {
     "Zona DAZN 2": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-plus/",
-      "fetched": "2026-12-25T20:20Z",
+      "fetched": "2026-12-26T06:22Z",
       "matches": []
     },
     "DAZN Italia": {
       "url": "https://www.livesoccertv.com/channels/dazn-italy/",
-      "fetched": "2026-12-25T20:20Z",
+      "fetched": "2026-12-26T06:22Z",
       "matches": [
         {
           "home": "Aldershot Town",
@@ -80,6 +80,15 @@
           "start_utc": "2026-12-26T12:30Z",
           "competition": "Kategoria e Parë",
           "url": "/match/pogradeci-vs-sopoti-librazhd/25zqmj#5762741"
+        },
+        {
+          "home": "Ebbsfleet United",
+          "away": "Dagenham & Redbridge",
+          "date": "2026-12-26",
+          "time_page": "08:00",
+          "start_utc": "2026-12-26T13:00Z",
+          "competition": "National League N / S",
+          "url": "/match/ebbsfleet-united-vs-dagenham-redbridge/44mm1#5860471"
         },
         {
           "home": "Vegas",
@@ -181,24 +190,6 @@
           "url": "/match/forest-green-rovers-vs-kidderminster-harriers/2wdyr#5682468"
         },
         {
-          "home": "Racing Club Brazzavile",
-          "away": "Kondzo",
-          "date": "2026-12-26",
-          "time_page": "10:00",
-          "start_utc": "2026-12-26T15:00Z",
-          "competition": "Congo Ligue 1",
-          "url": "/match/kondzo-vs-racing-club-brazzavile/2xpjza#5836151"
-        },
-        {
-          "home": "Ebbsfleet United",
-          "away": "Dagenham & Redbridge",
-          "date": "2026-12-26",
-          "time_page": "08:00",
-          "start_utc": "2026-12-26T13:00Z",
-          "competition": "National League N / S",
-          "url": "/match/ebbsfleet-united-vs-dagenham-redbridge/44mm1#5860471"
-        },
-        {
           "home": "Dorking",
           "away": "Horsham",
           "date": "2026-12-26",
@@ -208,24 +199,6 @@
           "url": "/match/horsham-vs-dorking/tskw3#5850970"
         },
         {
-          "home": "Dagenham & Redbridge",
-          "away": "Maidstone United",
-          "date": "2026-12-28",
-          "time_page": "10:00",
-          "start_utc": "2026-12-28T15:00Z",
-          "competition": "National League N / S",
-          "url": "/match/dagenham-redbridge-vs-maidstone-united/7eqx7#5860472"
-        },
-        {
-          "home": "Weston-super-Mare",
-          "away": "Truro City",
-          "date": "2026-12-28",
-          "time_page": "10:00",
-          "start_utc": "2026-12-28T15:00Z",
-          "competition": "National League N / S",
-          "url": "/match/weston-super-mare-vs-truro-city/88624#5860473"
-        },
-        {
           "home": "Falcons FC",
           "away": "Real de Banjul",
           "date": "2026-12-30",
@@ -233,15 +206,6 @@
           "start_utc": "2026-12-30T16:00Z",
           "competition": "GFF League",
           "url": "/match/real-de-banjul-vs-falcons-fc/c5yirb#5860891"
-        },
-        {
-          "home": "Dagenham & Redbridge",
-          "away": "Chelmsford City",
-          "date": "2027-01-02",
-          "time_page": "10:00",
-          "start_utc": "2027-01-02T15:00Z",
-          "competition": "National League N / S",
-          "url": "/match/dagenham-redbridge-vs-chelmsford-city/6ulyj#5860474"
         },
         {
           "home": "PVV",
@@ -283,7 +247,7 @@
     },
     "Sky Sport Uno": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-uno/",
-      "fetched": "2026-12-25T20:20Z",
+      "fetched": "2026-12-26T06:22Z",
       "matches": [
         {
           "home": "Aston Villa",
@@ -307,7 +271,7 @@
     },
     "Sky Sport Calcio": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-serie-a/",
-      "fetched": "2026-12-25T20:20Z",
+      "fetched": "2026-12-26T06:22Z",
       "matches": [
         {
           "home": "Aston Villa",
@@ -385,17 +349,17 @@
     },
     "Sky Sport Max": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-collection/",
-      "fetched": "2026-12-25T20:21Z",
+      "fetched": "2026-12-26T06:23Z",
       "matches": []
     },
     "Sky Sport Arena": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-arena-italy/",
-      "fetched": "2026-12-25T20:21Z",
+      "fetched": "2026-12-26T06:23Z",
       "matches": []
     },
     "Sky Sport 251": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-1/",
-      "fetched": "2026-12-25T20:21Z",
+      "fetched": "2026-12-26T06:23Z",
       "matches": [
         {
           "home": "Fulham",
@@ -440,7 +404,7 @@
     },
     "Zona DAZN": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-italy/",
-      "fetched": "2026-12-25T20:20Z",
+      "fetched": "2026-12-26T06:21Z",
       "matches": []
     },
     "Sky Sport 254": {
@@ -489,6 +453,6 @@
       "matches": []
     }
   },
-  "updated": "2026-12-25T20:24Z",
+  "updated": "2026-12-26T06:23Z",
   "page_timezone": "America/New_York"
 }
