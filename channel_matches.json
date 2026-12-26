@@ -374,7 +374,7 @@
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2026-12-25T20:22Z",
+      "fetched": "2026-12-26T13:32Z",
       "matches": [
         {
           "home": "Ipswich Town",
@@ -389,7 +389,7 @@
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2026-12-25T20:22Z",
+      "fetched": "2026-12-26T13:32Z",
       "matches": [
         {
           "home": "Everton",
@@ -409,50 +409,50 @@
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2026-12-25T20:22Z",
+      "fetched": "2026-12-26T13:32Z",
       "matches": []
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2026-12-25T20:22Z",
+      "fetched": "2026-12-26T13:32Z",
       "matches": []
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2026-12-25T20:22Z",
+      "fetched": "2026-12-26T13:33Z",
       "matches": []
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2026-12-25T20:23Z",
+      "fetched": "2026-12-26T13:33Z",
       "matches": []
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2026-12-25T20:23Z",
+      "fetched": "2026-12-26T13:33Z",
       "matches": []
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2026-12-25T20:23Z",
+      "fetched": "2026-12-26T13:33Z",
       "matches": []
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2026-12-25T20:24Z",
+      "fetched": "2026-12-26T13:34Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2026-12-25T20:24Z",
+      "fetched": "2026-12-26T13:34Z",
       "matches": []
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2026-12-25T20:24Z",
+      "fetched": "2026-12-26T13:34Z",
       "matches": []
     }
   },
-  "updated": "2026-12-26T06:23Z",
+  "updated": "2026-12-26T13:34Z",
   "page_timezone": "America/New_York"
 }
