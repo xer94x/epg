@@ -356,31 +356,31 @@
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2026-12-26T13:32Z",
+      "fetched": "2026-12-27T01:29Z",
       "matches": [
         {
-          "home": "Ipswich Town",
-          "away": "Brentford",
-          "date": "2026-12-26",
-          "time_page": "10:00",
-          "start_utc": "2026-12-26T15:00Z",
+          "home": "Manchester United",
+          "away": "Sunderland",
+          "date": "2026-12-30",
+          "time_page": "14:30",
+          "start_utc": "2026-12-30T19:30Z",
           "competition": "Premier League",
-          "url": "/match/ipswich-town-vs-brentford/2eopk#5661196"
+          "url": "/match/manchester-united-vs-sunderland/185ur#5661207"
         }
       ]
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2026-12-26T13:32Z",
+      "fetched": "2026-12-27T01:29Z",
       "matches": [
         {
-          "home": "Everton",
-          "away": "Sunderland",
-          "date": "2026-12-26",
-          "time_page": "10:00",
-          "start_utc": "2026-12-26T15:00Z",
+          "home": "Newcastle United",
+          "away": "Nottingham Forest",
+          "date": "2026-12-30",
+          "time_page": "14:30",
+          "start_utc": "2026-12-30T19:30Z",
           "competition": "Premier League",
-          "url": "/match/everton-vs-sunderland/17y18#5661193"
+          "url": "/match/newcastle-united-vs-nottingham-forest/1kzk2#5661208"
         }
       ]
     },
@@ -419,50 +419,80 @@
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2026-12-26T13:32Z",
-      "matches": []
+      "fetched": "2026-12-27T01:29Z",
+      "matches": [
+        {
+          "home": "Coventry City",
+          "away": "Brentford",
+          "date": "2026-12-30",
+          "time_page": "14:30",
+          "start_utc": "2026-12-30T19:30Z",
+          "competition": "Premier League",
+          "url": "/match/coventry-city-vs-brentford/2efxu#5661201"
+        }
+      ]
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2026-12-26T13:32Z",
-      "matches": []
+      "fetched": "2026-12-27T01:30Z",
+      "matches": [
+        {
+          "home": "Crystal Palace",
+          "away": "AFC Bournemouth",
+          "date": "2026-12-30",
+          "time_page": "14:30",
+          "start_utc": "2026-12-30T19:30Z",
+          "competition": "Premier League",
+          "url": "/match/crystal-palace-vs-afc-bournemouth/39my6#5661202"
+        }
+      ]
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2026-12-26T13:33Z",
-      "matches": []
+      "fetched": "2026-12-27T01:30Z",
+      "matches": [
+        {
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "date": "2026-12-30",
+          "time_page": "15:15",
+          "start_utc": "2026-12-30T20:15Z",
+          "competition": "Premier League",
+          "url": "/match/chelsea-vs-ipswich-town/1dv23#5661206"
+        }
+      ]
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2026-12-26T13:33Z",
+      "fetched": "2026-12-27T01:30Z",
       "matches": []
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2026-12-26T13:33Z",
+      "fetched": "2026-12-27T01:30Z",
       "matches": []
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2026-12-26T13:33Z",
+      "fetched": "2026-12-27T01:31Z",
       "matches": []
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2026-12-26T13:34Z",
+      "fetched": "2026-12-27T01:31Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2026-12-26T13:34Z",
+      "fetched": "2026-12-27T01:31Z",
       "matches": []
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2026-12-26T13:34Z",
+      "fetched": "2026-12-27T01:31Z",
       "matches": []
     }
   },
-  "updated": "2026-12-26T18:23Z",
+  "updated": "2026-12-27T01:31Z",
   "page_timezone": "America/New_York"
 }
