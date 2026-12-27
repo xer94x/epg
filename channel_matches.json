@@ -2,7 +2,7 @@
   "channels": {
     "Zona DAZN 2": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-plus/",
-      "fetched": "2026-12-27T07:38Z",
+      "fetched": "2026-12-27T19:19Z",
       "matches": [
         {
           "home": "Udinese",
@@ -17,143 +17,8 @@
     },
     "DAZN Italia": {
       "url": "https://www.livesoccertv.com/channels/dazn-italy/",
-      "fetched": "2026-12-27T07:38Z",
+      "fetched": "2026-12-27T19:19Z",
       "matches": [
-        {
-          "home": "Modena",
-          "away": "Palermo",
-          "date": "2026-12-27",
-          "time_page": "06:30",
-          "start_utc": "2026-12-27T11:30Z",
-          "competition": "Serie B",
-          "url": "/match/palermo-vs-modena/36e23#5742653"
-        },
-        {
-          "home": "Anderlecht",
-          "away": "Sint-Truiden",
-          "date": "2026-12-27",
-          "time_page": "07:30",
-          "start_utc": "2026-12-27T12:30Z",
-          "competition": "Pro League",
-          "url": "/match/anderlecht-vs-sint-truiden/433xa#5673588"
-        },
-        {
-          "home": "Jeunesse Unie de Kintélé",
-          "away": "JS Talangaï",
-          "date": "2026-12-27",
-          "time_page": "08:00",
-          "start_utc": "2026-12-27T13:00Z",
-          "competition": "Congo Ligue 1",
-          "url": "/match/js-talangai-vs-jeunesse-unie-de-kintele/9bv31s#5836152"
-        },
-        {
-          "home": "Kouilou Fa",
-          "away": "AS Cheminots",
-          "date": "2026-12-27",
-          "time_page": "08:00",
-          "start_utc": "2026-12-27T13:00Z",
-          "competition": "Congo Ligue 1",
-          "url": "/match/kouilou-fa-vs-as-cheminots/18p058i49#5860885"
-        },
-        {
-          "home": "Arezzo",
-          "away": "Vicenza",
-          "date": "2026-12-27",
-          "time_page": "09:00",
-          "start_utc": "2026-12-27T14:00Z",
-          "competition": "Serie B",
-          "url": "/match/vicenza-vs-arezzo/aptnq#5742646"
-        },
-        {
-          "home": "Catanzaro",
-          "away": "Empoli",
-          "date": "2026-12-27",
-          "time_page": "09:00",
-          "start_utc": "2026-12-27T14:00Z",
-          "competition": "Serie B",
-          "url": "/match/empoli-vs-catanzaro/8te8v#5742648"
-        },
-        {
-          "home": "Cremonese",
-          "away": "Ascoli",
-          "date": "2026-12-27",
-          "time_page": "09:00",
-          "start_utc": "2026-12-27T14:00Z",
-          "competition": "Serie B",
-          "url": "/match/ascoli-vs-cremonese/8pbqn#5742650"
-        },
-        {
-          "home": "Mantova",
-          "away": "Calcio Padova",
-          "date": "2026-12-27",
-          "time_page": "09:00",
-          "start_utc": "2026-12-27T14:00Z",
-          "competition": "Serie B",
-          "url": "/match/mantova-vs-calcio-padova/4otj6#5742652"
-        },
-        {
-          "home": "Südtirol",
-          "away": "Carrarese",
-          "date": "2026-12-27",
-          "time_page": "09:00",
-          "start_utc": "2026-12-27T14:00Z",
-          "competition": "Serie B",
-          "url": "/match/carrarese-vs-sudtirol/dxok2#5742655"
-        },
-        {
-          "home": "Virtus Entella",
-          "away": "Benevento",
-          "date": "2026-12-27",
-          "time_page": "09:00",
-          "start_utc": "2026-12-27T14:00Z",
-          "competition": "Serie B",
-          "url": "/match/benevento-vs-virtus-entella/dzl9h#5742651"
-        },
-        {
-          "home": "AS Tambo",
-          "away": "étoile Filante",
-          "date": "2026-12-27",
-          "time_page": "10:00",
-          "start_utc": "2026-12-27T15:00Z",
-          "competition": "Ligue 3",
-          "url": "/match/as-tambo-vs-etoile-filante/od713gq84#5858453"
-        },
-        {
-          "home": "FC Nathaly's",
-          "away": "Vita Club Mokanda",
-          "date": "2026-12-27",
-          "time_page": "10:00",
-          "start_utc": "2026-12-27T15:00Z",
-          "competition": "Congo Ligue 1",
-          "url": "/match/fc-nathalys-vs-vita-club-mokanda/2pk9h98h7#5860886"
-        },
-        {
-          "home": "Red Stars",
-          "away": "Inter Club",
-          "date": "2026-12-27",
-          "time_page": "10:00",
-          "start_utc": "2026-12-27T15:00Z",
-          "competition": "Congo Ligue 1",
-          "url": "/match/inter-club-vs-red-stars/adk9c6#5836155"
-        },
-        {
-          "home": "AS Real",
-          "away": "FC Diarra",
-          "date": "2026-12-27",
-          "time_page": "11:00",
-          "start_utc": "2026-12-27T16:00Z",
-          "competition": "Première Division",
-          "url": "/match/as-real-vs-fc-diarra/5rw8ng4un#5861338"
-        },
-        {
-          "home": "Cesena",
-          "away": "Pisa",
-          "date": "2026-12-27",
-          "time_page": "11:15",
-          "start_utc": "2026-12-27T16:15Z",
-          "competition": "Serie B",
-          "url": "/match/cesena-vs-pisa/8nh2y#5742649"
-        },
         {
           "home": "Egnatia Rrogozhinë",
           "away": "Dinamo City",
@@ -200,6 +65,141 @@
           "url": "/match/carnbee-mt-pleasant-vs-phoenix/28fk0vxc9#5860895"
         },
         {
+          "home": "Defence Force",
+          "away": "Police",
+          "date": "2026-12-27",
+          "time_page": "19:00",
+          "start_utc": "2026-12-28T00:00Z",
+          "competition": "T & T Pro League",
+          "url": "/match/defence-force-vs-police/xzirp#5860478"
+        },
+        {
+          "home": "AFC Hornchurch",
+          "away": "Boreham Wood",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/boreham-wood-vs-afc-hornchurch/8gogy#5682479"
+        },
+        {
+          "home": "Altrincham",
+          "away": "Barrow",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/altrincham-vs-barrow/2v94w#5682474"
+        },
+        {
+          "home": "Carlisle United",
+          "away": "Hartlepool United",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/carlisle-united-vs-hartlepool-united/3fvvm#5682476"
+        },
+        {
+          "home": "Dagenham & Redbridge",
+          "away": "Maidstone United",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League N / S",
+          "url": "/match/dagenham-redbridge-vs-maidstone-united/7eqx7#5860472"
+        },
+        {
+          "home": "Fylde",
+          "away": "Gateshead",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/gateshead-vs-fylde/5feqq#5682473"
+        },
+        {
+          "home": "Halifax Town",
+          "away": "Scunthorpe United",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/scunthorpe-united-vs-halifax-town/46vos#5682477"
+        },
+        {
+          "home": "Merthyr Town",
+          "away": "Brackley Town",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League N / S",
+          "url": "/match/brackley-town-vs-merthyr-town/r9bxf#5685753"
+        },
+        {
+          "home": "Southport",
+          "away": "Chester",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League N / S",
+          "url": "/match/chester-vs-southport/45tsk#5685757"
+        },
+        {
+          "home": "Sutton United",
+          "away": "Southend United",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/southend-united-vs-sutton-united/5ll4q#5682480"
+        },
+        {
+          "home": "Tamworth",
+          "away": "Kidderminster Harriers",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/kidderminster-harriers-vs-tamworth/2x9c5#5682481"
+        },
+        {
+          "home": "Weston-super-Mare",
+          "away": "Truro City",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League N / S",
+          "url": "/match/weston-super-mare-vs-truro-city/88624#5860473"
+        },
+        {
+          "home": "Woking",
+          "away": "Yeovil Town",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/yeovil-town-vs-woking/5loh2#5682483"
+        },
+        {
+          "home": "Worthing",
+          "away": "Aldershot Town",
+          "date": "2026-12-28",
+          "time_page": "10:00",
+          "start_utc": "2026-12-28T15:00Z",
+          "competition": "National League",
+          "url": "/match/aldershot-town-vs-worthing/89r28#5682484"
+        },
+        {
+          "home": "Colley Stars FC",
+          "away": "Bst Galaxy FC",
+          "date": "2026-12-28",
+          "time_page": "11:00",
+          "start_utc": "2026-12-28T16:00Z",
+          "competition": "GFF League",
+          "url": "/match/colley-stars-fc-vs-bst-galaxy-fc/1zffilzl8#5861606"
+        },
+        {
           "home": "Falcons FC",
           "away": "Real de Banjul",
           "date": "2026-12-30",
@@ -243,6 +243,24 @@
           "start_utc": "2027-01-03T22:00Z",
           "competition": "Suriname Major League",
           "url": "/match/transvaal-vs-robin-hood/7x9nvi#5859181"
+        },
+        {
+          "home": "PVV",
+          "away": "Leo Victor",
+          "date": "2027-01-09",
+          "time_page": "14:00",
+          "start_utc": "2027-01-09T19:00Z",
+          "competition": "Suriname Major League",
+          "url": "/match/leo-victor-vs-pvv/vu9lg4#5861610"
+        },
+        {
+          "home": "Broki",
+          "away": "Flora",
+          "date": "2027-01-09",
+          "time_page": "16:30",
+          "start_utc": "2027-01-09T21:30Z",
+          "competition": "Suriname Major League",
+          "url": "/match/broki-vs-flora/vd0680#5861611"
         },
         {
           "home": "Aldershot Town",
@@ -311,7 +329,7 @@
     },
     "Sky Sport Uno": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-uno/",
-      "fetched": "2026-12-27T07:38Z",
+      "fetched": "2026-12-27T19:19Z",
       "matches": [
         {
           "home": "Everton",
@@ -335,26 +353,8 @@
     },
     "Sky Sport Calcio": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-serie-a/",
-      "fetched": "2026-12-27T07:38Z",
+      "fetched": "2026-12-27T19:20Z",
       "matches": [
-        {
-          "home": "Coventry City",
-          "away": "Chelsea",
-          "date": "2026-12-27",
-          "time_page": "09:00",
-          "start_utc": "2026-12-27T14:00Z",
-          "competition": "Premier League",
-          "url": "/match/chelsea-vs-coventry-city/1doel#5661191"
-        },
-        {
-          "home": "Manchester United",
-          "away": "Nottingham Forest",
-          "date": "2026-12-27",
-          "time_page": "11:30",
-          "start_utc": "2026-12-27T16:30Z",
-          "competition": "Premier League",
-          "url": "/match/manchester-united-vs-nottingham-forest/1ebqm#5661197"
-        },
         {
           "home": "Crystal Palace",
           "away": "Arsenal",
@@ -413,12 +413,12 @@
     },
     "Sky Sport Max": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-collection/",
-      "fetched": "2026-12-27T07:39Z",
+      "fetched": "2026-12-27T19:20Z",
       "matches": []
     },
     "Sky Sport Arena": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-arena-italy/",
-      "fetched": "2026-12-27T07:39Z",
+      "fetched": "2026-12-27T19:20Z",
       "matches": [
         {
           "home": "Aston Villa",
@@ -433,7 +433,7 @@
     },
     "Sky Sport 251": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-1/",
-      "fetched": "2026-12-27T07:39Z",
+      "fetched": "2026-12-27T19:20Z",
       "matches": [
         {
           "home": "Hull City",
@@ -514,7 +514,7 @@
     },
     "Zona DAZN": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-italy/",
-      "fetched": "2026-12-27T07:38Z",
+      "fetched": "2026-12-27T19:19Z",
       "matches": [
         {
           "home": "Cagliari",
@@ -657,6 +657,6 @@
       "matches": []
     }
   },
-  "updated": "2026-12-27T14:49Z",
+  "updated": "2026-12-27T19:20Z",
   "page_timezone": "America/New_York"
 }
