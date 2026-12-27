@@ -484,7 +484,7 @@
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2026-12-27T01:29Z",
+      "fetched": "2026-12-27T14:47Z",
       "matches": [
         {
           "home": "Manchester United",
@@ -499,7 +499,7 @@
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2026-12-27T01:29Z",
+      "fetched": "2026-12-27T14:47Z",
       "matches": [
         {
           "home": "Newcastle United",
@@ -583,7 +583,7 @@
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2026-12-27T01:29Z",
+      "fetched": "2026-12-27T14:47Z",
       "matches": [
         {
           "home": "Coventry City",
@@ -598,7 +598,7 @@
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2026-12-27T01:30Z",
+      "fetched": "2026-12-27T14:48Z",
       "matches": [
         {
           "home": "Crystal Palace",
@@ -613,7 +613,7 @@
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2026-12-27T01:30Z",
+      "fetched": "2026-12-27T14:48Z",
       "matches": [
         {
           "home": "Ipswich Town",
@@ -628,35 +628,35 @@
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2026-12-27T01:30Z",
+      "fetched": "2026-12-27T14:48Z",
       "matches": []
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2026-12-27T01:30Z",
+      "fetched": "2026-12-27T14:48Z",
       "matches": []
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2026-12-27T01:31Z",
+      "fetched": "2026-12-27T14:49Z",
       "matches": []
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2026-12-27T01:31Z",
+      "fetched": "2026-12-27T14:49Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2026-12-27T01:31Z",
+      "fetched": "2026-12-27T14:49Z",
       "matches": []
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2026-12-27T01:31Z",
+      "fetched": "2026-12-27T14:49Z",
       "matches": []
     }
   },
-  "updated": "2026-12-27T07:39Z",
+  "updated": "2026-12-27T14:49Z",
   "page_timezone": "America/New_York"
 }
