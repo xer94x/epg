@@ -2,7 +2,7 @@
   "channels": {
     "Zona DAZN 2": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-plus/",
-      "fetched": "2026-12-30T00:34Z",
+      "fetched": "2026-12-30T15:24Z",
       "matches": [
         {
           "home": "Udinese",
@@ -17,17 +17,8 @@
     },
     "DAZN Italia": {
       "url": "https://www.livesoccertv.com/channels/dazn-italy/",
-      "fetched": "2026-12-30T00:35Z",
+      "fetched": "2026-12-30T15:25Z",
       "matches": [
-        {
-          "home": "Point Fortin",
-          "away": "Cunupia",
-          "date": "2026-12-29",
-          "time_page": "19:00",
-          "start_utc": "2026-12-30T00:00Z",
-          "competition": "T & T Pro League",
-          "url": "/match/point-fortin-vs-cunupia/4eiprp#5861343"
-        },
         {
           "home": "Nouvelle Génération",
           "away": "Diables Noirs",
@@ -200,6 +191,15 @@
           "url": "/match/kidderminster-harriers-vs-worthing/5pw0k#5682496"
         },
         {
+          "home": "Levante",
+          "away": "Valencia",
+          "date": "2027-01-02",
+          "time_page": "10:15",
+          "start_utc": "2027-01-02T15:15Z",
+          "competition": "La Liga",
+          "url": "/match/valencia-vs-levante/2dled#5667457"
+        },
+        {
           "home": "Falcons FC",
           "away": "Real de Banjul",
           "date": "2026-12-30",
@@ -261,15 +261,6 @@
           "start_utc": "2027-01-03T22:00Z",
           "competition": "Suriname Major League",
           "url": "/match/transvaal-vs-robin-hood/7x9nvi#5859181"
-        },
-        {
-          "home": "Blackburn Rovers",
-          "away": "Newcastle United",
-          "date": "2027-01-09",
-          "time_page": "10:00",
-          "start_utc": "2027-01-09T15:00Z",
-          "competition": "FA Cup",
-          "url": "/match/blackburn-rovers-vs-newcastle-united/1dv26#5861615"
         },
         {
           "home": "Preston North End",
@@ -338,7 +329,7 @@
     },
     "Sky Sport Uno": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-uno/",
-      "fetched": "2026-12-30T00:35Z",
+      "fetched": "2026-12-30T15:25Z",
       "matches": [
         {
           "home": "Leeds United",
@@ -398,7 +389,7 @@
     },
     "Sky Sport Calcio": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-serie-a/",
-      "fetched": "2026-12-30T00:35Z",
+      "fetched": "2026-12-30T15:25Z",
       "matches": [
         {
           "home": "Leeds United",
@@ -494,7 +485,7 @@
     },
     "Sky Sport Max": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-collection/",
-      "fetched": "2026-12-30T00:36Z",
+      "fetched": "2026-12-30T15:26Z",
       "matches": [
         {
           "home": "Liverpool",
@@ -509,7 +500,7 @@
     },
     "Sky Sport Arena": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-arena-italy/",
-      "fetched": "2026-12-30T00:36Z",
+      "fetched": "2026-12-30T15:27Z",
       "matches": [
         {
           "home": "Aston Villa",
@@ -524,7 +515,7 @@
     },
     "Sky Sport 251": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-1/",
-      "fetched": "2026-12-30T00:36Z",
+      "fetched": "2026-12-30T15:27Z",
       "matches": [
         {
           "home": "Fulham",
@@ -611,7 +602,7 @@
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2026-12-30T00:32Z",
+      "fetched": "2026-12-30T15:22Z",
       "matches": [
         {
           "home": "Manchester United",
@@ -626,7 +617,7 @@
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2026-12-30T00:32Z",
+      "fetched": "2026-12-30T15:23Z",
       "matches": [
         {
           "home": "Newcastle United",
@@ -641,7 +632,7 @@
     },
     "Zona DAZN": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-italy/",
-      "fetched": "2026-12-30T00:34Z",
+      "fetched": "2026-12-30T15:24Z",
       "matches": [
         {
           "home": "Cagliari",
@@ -818,7 +809,7 @@
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2026-12-30T00:33Z",
+      "fetched": "2026-12-30T15:23Z",
       "matches": [
         {
           "home": "Coventry City",
@@ -833,7 +824,7 @@
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2026-12-30T00:33Z",
+      "fetched": "2026-12-30T15:23Z",
       "matches": [
         {
           "home": "Crystal Palace",
@@ -848,7 +839,7 @@
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2026-12-30T00:33Z",
+      "fetched": "2026-12-30T15:24Z",
       "matches": [
         {
           "home": "Ipswich Town",
@@ -863,12 +854,12 @@
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2026-12-30T00:33Z",
+      "fetched": "2026-12-30T15:24Z",
       "matches": []
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2026-12-30T00:34Z",
+      "fetched": "2026-12-30T15:25Z",
       "matches": [
         {
           "home": "Sunderland",
@@ -883,7 +874,7 @@
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2026-12-30T00:34Z",
+      "fetched": "2026-12-30T15:25Z",
       "matches": [
         {
           "home": "Nottingham Forest",
@@ -898,20 +889,20 @@
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2026-12-30T00:35Z",
+      "fetched": "2026-12-30T15:26Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2026-12-30T00:35Z",
+      "fetched": "2026-12-30T15:26Z",
       "matches": []
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2026-12-30T00:36Z",
+      "fetched": "2026-12-30T15:27Z",
       "matches": []
     }
   },
-  "updated": "2026-12-30T00:36Z",
+  "updated": "2026-12-30T15:27Z",
   "page_timezone": "America/New_York"
 }
