@@ -2,7 +2,7 @@
   "channels": {
     "Zona DAZN 2": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-plus/",
-      "fetched": "2027-01-01T03:00Z",
+      "fetched": "2027-01-01T18:40Z",
       "matches": [
         {
           "home": "Udinese",
@@ -17,7 +17,7 @@
     },
     "DAZN Italia": {
       "url": "https://www.livesoccertv.com/channels/dazn-italy/",
-      "fetched": "2027-01-01T03:00Z",
+      "fetched": "2027-01-01T18:40Z",
       "matches": [
         {
           "home": "Police Force FC",
@@ -221,10 +221,10 @@
           "home": "Roma",
           "away": "Internazionale",
           "date": "2027-01-02",
-          "time_page": "16:48",
-          "start_utc": "2027-01-02T21:48Z",
+          "time_page": "16:44",
+          "start_utc": "2027-01-02T21:44Z",
           "competition": "Serie A",
-          "url": "/match/roma-vs-internazionale/1wrcg#5861934"
+          "url": "/match/roma-vs-internazionale/1wrcg#5863390"
         },
         {
           "home": "Voorwaarts",
@@ -239,10 +239,10 @@
           "home": "Roma",
           "away": "Internazionale",
           "date": "2027-01-03",
-          "time_page": "16:48",
-          "start_utc": "2027-01-03T21:48Z",
+          "time_page": "16:44",
+          "start_utc": "2027-01-03T21:44Z",
           "competition": "Serie A",
-          "url": "/match/roma-vs-internazionale/1wrcg#5861935"
+          "url": "/match/roma-vs-internazionale/1wrcg#5863391"
         },
         {
           "home": "Transvaal",
@@ -302,7 +302,7 @@
     },
     "Sky Sport Uno": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-uno/",
-      "fetched": "2027-01-01T03:01Z",
+      "fetched": "2027-01-01T18:41Z",
       "matches": [
         {
           "home": "Leeds United",
@@ -380,7 +380,7 @@
     },
     "Sky Sport Calcio": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-serie-a/",
-      "fetched": "2027-01-01T03:01Z",
+      "fetched": "2027-01-01T18:41Z",
       "matches": [
         {
           "home": "Leeds United",
@@ -494,7 +494,7 @@
     },
     "Sky Sport Max": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-collection/",
-      "fetched": "2027-01-01T03:01Z",
+      "fetched": "2027-01-01T18:41Z",
       "matches": [
         {
           "home": "Liverpool",
@@ -536,7 +536,7 @@
     },
     "Sky Sport Arena": {
       "url": "https://www.livesoccertv.com/channels/sky-sport-arena-italy/",
-      "fetched": "2027-01-01T03:02Z",
+      "fetched": "2027-01-01T18:42Z",
       "matches": [
         {
           "home": "Foggia",
@@ -569,7 +569,7 @@
     },
     "Sky Sport 251": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-1/",
-      "fetched": "2027-01-01T03:03Z",
+      "fetched": "2027-01-01T18:43Z",
       "matches": [
         {
           "home": "Spezia",
@@ -683,7 +683,7 @@
     },
     "Sky Sport 252": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-2/",
-      "fetched": "2027-01-01T02:59Z",
+      "fetched": "2027-01-01T18:39Z",
       "matches": [
         {
           "home": "Sorrento",
@@ -725,7 +725,7 @@
     },
     "Sky Sport 253": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-3/",
-      "fetched": "2027-01-01T02:59Z",
+      "fetched": "2027-01-01T18:39Z",
       "matches": [
         {
           "home": "Novara",
@@ -767,7 +767,7 @@
     },
     "Zona DAZN": {
       "url": "https://www.livesoccertv.com/channels/dazn-1-italy/",
-      "fetched": "2027-01-01T02:59Z",
+      "fetched": "2027-01-01T18:39Z",
       "matches": [
         {
           "home": "Cagliari",
@@ -944,7 +944,7 @@
     },
     "Sky Sport 254": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-4/",
-      "fetched": "2027-01-01T02:59Z",
+      "fetched": "2027-01-01T18:40Z",
       "matches": [
         {
           "home": "Sassari Torres",
@@ -986,7 +986,7 @@
     },
     "Sky Sport 255": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-5/",
-      "fetched": "2027-01-01T03:00Z",
+      "fetched": "2027-01-01T18:40Z",
       "matches": [
         {
           "home": "Forlì",
@@ -1028,7 +1028,7 @@
     },
     "Sky Sport 256": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-6/",
-      "fetched": "2027-01-01T03:00Z",
+      "fetched": "2027-01-01T18:41Z",
       "matches": [
         {
           "home": "Pianese",
@@ -1061,7 +1061,7 @@
     },
     "Sky Sport 257": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-7/",
-      "fetched": "2027-01-01T03:01Z",
+      "fetched": "2027-01-01T18:41Z",
       "matches": [
         {
           "home": "Cavese",
@@ -1076,7 +1076,7 @@
     },
     "Sky Sport 258": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-8/",
-      "fetched": "2027-01-01T03:01Z",
+      "fetched": "2027-01-01T18:42Z",
       "matches": [
         {
           "home": "Sunderland",
@@ -1100,7 +1100,7 @@
     },
     "Sky Sport 259": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-9/",
-      "fetched": "2027-01-01T03:02Z",
+      "fetched": "2027-01-01T18:42Z",
       "matches": [
         {
           "home": "Nottingham Forest",
@@ -1124,17 +1124,17 @@
     },
     "Sky Sport 260": {
       "url": "https://www.livesoccertv.com/channels/sky-calcio-10/",
-      "fetched": "2027-01-01T03:02Z",
+      "fetched": "2027-01-01T18:42Z",
       "matches": []
     },
     "RSI LA2": {
       "url": "https://www.livesoccertv.com/channels/rsi-la-2/",
-      "fetched": "2027-01-01T03:02Z",
+      "fetched": "2027-01-01T18:43Z",
       "matches": []
     },
     "Prime Video": {
       "url": "https://www.livesoccertv.com/channels/amazon-prime-video-italy/",
-      "fetched": "2027-01-01T03:03Z",
+      "fetched": "2027-01-01T18:43Z",
       "matches": [
         {
           "home": "Como",
@@ -1148,6 +1148,6 @@
       ]
     }
   },
-  "updated": "2027-01-01T03:03Z",
+  "updated": "2027-01-01T18:43Z",
   "page_timezone": "America/New_York"
 }
